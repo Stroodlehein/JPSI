@@ -9,9 +9,9 @@
     "comex_silver_jpy_g": 220.98,
     "nihon_silver_buy": 242.55,
     "nanboya_sv1000": 227.0,
-    "mercari_mspi_b": 283.67,
-    "mercari_mspi_b_listings": 3,
-    "mercari_mspi_b_avg_jpy": 8827
+    "mercari_mspi_b": 312.8,
+    "mercari_mspi_b_listings": 5,
+    "mercari_mspi_b_avg_jpy": 9740
   },
   "errors": [],
   "sources": {
@@ -24,21 +24,31 @@
   "comex_updated_at_utc": "2026-11-30T21:19:04+00:00",
   "mercari_listings": [
     {
+      "coin": "American Silver Eagle",
+      "jpy": 10000,
+      "jpy_g": 321.0
+    },
+    {
+      "coin": "Canadian Maple Leaf",
+      "jpy": 10500,
+      "jpy_g": 337.0
+    },
+    {
+      "coin": "Canadian Maple",
+      "jpy": 9200,
+      "jpy_g": 296.0
+    },
+    {
       "coin": "Britannia",
-      "jpy": 9280,
-      "jpy_g": 298.0
+      "jpy": 10000,
+      "jpy_g": 321.0
     },
     {
       "coin": "Austrian Philharmonic",
-      "jpy": 8400,
-      "jpy_g": 270.0
-    },
-    {
-      "coin": "Austrian Philharmonic",
-      "jpy": 8800,
-      "jpy_g": 283.0
+      "jpy": 9000,
+      "jpy_g": 289.0
     }
   ],
-  "mspi_updated_at_utc": "2026-11-30T00:01:46+00:00",
-  "mspi_updated_date": "2026-11-30"
+  "mspi_updated_at_utc": "2026-12-01T00:02:19+00:00",
+  "mspi_updated_date": "2026-12-01"
 }
