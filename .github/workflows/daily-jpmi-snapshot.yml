@@ -1,6 +1,9 @@
 name: Daily JPMI Snapshot Safety Net
 
 on:
+  schedule:
+    - cron: '23,43 10-14 * * 1-5' # 19:23-23:43 JST
+    - cron: '37 0 * * 1-5' # 09:37 JST gap audit
   # The COMEX workflow runs independently throughout the day. When one of its
   # successful runs finishes after 19:00 JST, use it as a reliable event-based
   # trigger instead of depending only on GitHub's delayed cron scheduler.
@@ -24,7 +27,7 @@ jobs:
   ensure-daily-snapshot:
     # Ignore failed/cancelled COMEX runs. Manual safety-net runs are allowed.
     if: >-
-      github.event_name == 'workflow_dispatch' ||
+      github.event_name != 'workflow_run' ||
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
 
@@ -76,3 +79,18 @@ jobs:
         run: |
           echo "The Update JPSI price feeds workflow was dispatched."
           echo "Its existing duplicate protection will create one row for today's JST date."
+
+      - name: Audit recent historical gaps
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timedelta, timezone
+          today = datetime.now(timezone(timedelta(hours=9))).date()
+          with open('jpmi-history.json') as f:
+              dates = {r['date'] for r in json.load(f)}
+          missing = [(today-timedelta(days=i)).isoformat() for i in range(1,8) if (today-timedelta(days=i)).weekday()<5 and (today-timedelta(days=i)).isoformat() not in dates]
+          if missing:
+              print('::error::Missing JPMI weekday observations (verify holidays): ' + ', '.join(missing))
+              raise SystemExit(1)
+          PY
