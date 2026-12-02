@@ -14,8 +14,8 @@
       "tanaka_silver_buy": 506.22,
       "nihon_silver_buy": 517.22,
       "mitsubishi_silver_buy": null,
-      "nanboya_sv1000": 508.0,
-      "daikichi_sv1000": 501.0
+      "nanboya_sv1000": 508,
+      "daikichi_sv1000": 501
     },
     "cleaning": {
       "rs_components_used": [
@@ -51,8 +51,8 @@
       "tanaka_silver_buy": 460.46,
       "nihon_silver_buy": 497.53,
       "mitsubishi_silver_buy": 479.38,
-      "nanboya_sv1000": 489.0,
-      "daikichi_sv1000": 482.0
+      "nanboya_sv1000": 489,
+      "daikichi_sv1000": 482
     },
     "cleaning": {
       "rs_components_used": [
@@ -78,7 +78,7 @@
     "date": "2026-03-04",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 459.51,
-    "db_jpy_g": 471.0,
+    "db_jpy_g": 471,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": null,
     "comex_usd_oz": 84.0241,
@@ -86,11 +86,11 @@
     "jpmi_ag_jpy_g": 463.57,
     "premium_pct": null,
     "components": {
-      "tanaka_silver_buy": 462.0,
+      "tanaka_silver_buy": 462,
       "nihon_silver_buy": 453.31,
       "mitsubishi_silver_buy": 463.21,
-      "nanboya_sv1000": 489.0,
-      "daikichi_sv1000": 453.0
+      "nanboya_sv1000": 489,
+      "daikichi_sv1000": 453
     },
     "cleaning": {
       "rs_components_used": [
@@ -116,7 +116,7 @@
     "date": "2026-03-05",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 453.49,
-    "db_jpy_g": 450.0,
+    "db_jpy_g": 450,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": 419.42,
     "comex_usd_oz": 82.8071,
@@ -127,8 +127,8 @@
       "tanaka_silver_buy": 449.57,
       "nihon_silver_buy": 460.68,
       "mitsubishi_silver_buy": 450.23,
-      "nanboya_sv1000": 452.0,
-      "daikichi_sv1000": 448.0
+      "nanboya_sv1000": 452,
+      "daikichi_sv1000": 448
     },
     "cleaning": {
       "rs_components_used": [
@@ -154,7 +154,7 @@
     "date": "2026-03-06",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 456.94,
-    "db_jpy_g": 449.0,
+    "db_jpy_g": 449,
     "mspi_b_jpy_g": 668.73,
     "comex_jpy_g": 429.24,
     "comex_usd_oz": 84.542,
@@ -165,8 +165,8 @@
       "tanaka_silver_buy": 453.09,
       "nihon_silver_buy": 457.49,
       "mitsubishi_silver_buy": 460.24,
-      "nanboya_sv1000": 449.0,
-      "daikichi_sv1000": 449.0
+      "nanboya_sv1000": 449,
+      "daikichi_sv1000": 449
     },
     "cleaning": {
       "rs_components_used": [
@@ -193,7 +193,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 452.5,
     "db_jpy_g": 426.5,
-    "mspi_b_jpy_g": 698.0,
+    "mspi_b_jpy_g": 698,
     "comex_jpy_g": 445.81,
     "comex_usd_oz": 87.4842,
     "usd_jpy": 158.5,
@@ -203,8 +203,8 @@
       "tanaka_silver_buy": 452.1,
       "nihon_silver_buy": 449.68,
       "mitsubishi_silver_buy": 455.73,
-      "nanboya_sv1000": 406.0,
-      "daikichi_sv1000": 447.0
+      "nanboya_sv1000": 406,
+      "daikichi_sv1000": 447
     },
     "cleaning": {
       "rs_components_used": [
@@ -230,7 +230,7 @@
     "date": "2026-03-10",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 483.38,
-    "db_jpy_g": 475.0,
+    "db_jpy_g": 475,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": 448.43,
     "comex_usd_oz": 88.3999,
@@ -241,8 +241,8 @@
       "tanaka_silver_buy": 482.46,
       "nihon_silver_buy": 480.26,
       "mitsubishi_silver_buy": 487.41,
-      "nanboya_sv1000": 471.0,
-      "daikichi_sv1000": 479.0
+      "nanboya_sv1000": 471,
+      "daikichi_sv1000": 479
     },
     "cleaning": {
       "rs_components_used": [
@@ -268,7 +268,7 @@
     "date": "2026-03-11",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 483.38,
-    "db_jpy_g": 475.0,
+    "db_jpy_g": 475,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": 432.1,
     "comex_usd_oz": 84.7617,
@@ -279,8 +279,8 @@
       "tanaka_silver_buy": 482.46,
       "nihon_silver_buy": 480.26,
       "mitsubishi_silver_buy": 487.41,
-      "nanboya_sv1000": 471.0,
-      "daikichi_sv1000": 479.0
+      "nanboya_sv1000": 471,
+      "daikichi_sv1000": 479
     },
     "cleaning": {
       "rs_components_used": [
@@ -306,7 +306,7 @@
     "date": "2026-03-12",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 483.38,
-    "db_jpy_g": 475.0,
+    "db_jpy_g": 475,
     "mspi_b_jpy_g": 691.23,
     "comex_jpy_g": 429.9,
     "comex_usd_oz": 84.1709,
@@ -317,8 +317,8 @@
       "tanaka_silver_buy": 482.46,
       "nihon_silver_buy": 480.26,
       "mitsubishi_silver_buy": 487.41,
-      "nanboya_sv1000": 471.0,
-      "daikichi_sv1000": 479.0
+      "nanboya_sv1000": 471,
+      "daikichi_sv1000": 479
     },
     "cleaning": {
       "rs_components_used": [
@@ -344,7 +344,7 @@
     "date": "2026-03-13",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 483.38,
-    "db_jpy_g": 475.0,
+    "db_jpy_g": 475,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": 412.93,
     "comex_usd_oz": 80.6099,
@@ -355,8 +355,8 @@
       "tanaka_silver_buy": 482.46,
       "nihon_silver_buy": 480.26,
       "mitsubishi_silver_buy": 487.41,
-      "nanboya_sv1000": 471.0,
-      "daikichi_sv1000": 479.0
+      "nanboya_sv1000": 471,
+      "daikichi_sv1000": 479
     },
     "cleaning": {
       "rs_components_used": [
@@ -382,7 +382,7 @@
     "date": "2026-03-16",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 443.7,
-    "db_jpy_g": 446.0,
+    "db_jpy_g": 446,
     "mspi_b_jpy_g": null,
     "comex_jpy_g": 415.13,
     "comex_usd_oz": 81.1361,
@@ -393,8 +393,8 @@
       "tanaka_silver_buy": 430.87,
       "nihon_silver_buy": 453.97,
       "mitsubishi_silver_buy": 446.27,
-      "nanboya_sv1000": 445.0,
-      "daikichi_sv1000": 447.0
+      "nanboya_sv1000": 445,
+      "daikichi_sv1000": 447
     },
     "cleaning": {
       "rs_components_used": [
@@ -431,8 +431,8 @@
       "tanaka_silver_buy": 447.04,
       "nihon_silver_buy": 447.04,
       "mitsubishi_silver_buy": 449.79,
-      "nanboya_sv1000": 438.0,
-      "daikichi_sv1000": 441.0
+      "nanboya_sv1000": 438,
+      "daikichi_sv1000": 441
     },
     "cleaning": {
       "rs_components_used": [
@@ -458,7 +458,7 @@
     "date": "2026-03-18",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 440.88,
-    "db_jpy_g": 434.0,
+    "db_jpy_g": 434,
     "mspi_b_jpy_g": 667.1,
     "comex_jpy_g": 390.25,
     "comex_usd_oz": 76.0726,
@@ -469,8 +469,8 @@
       "tanaka_silver_buy": 441.43,
       "nihon_silver_buy": 441.43,
       "mitsubishi_silver_buy": 439.78,
-      "nanboya_sv1000": 433.0,
-      "daikichi_sv1000": 435.0
+      "nanboya_sv1000": 433,
+      "daikichi_sv1000": 435
     },
     "cleaning": {
       "rs_components_used": [
@@ -496,7 +496,7 @@
     "date": "2026-03-19",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 426.18,
-    "db_jpy_g": 419.0,
+    "db_jpy_g": 419,
     "mspi_b_jpy_g": 643.03,
     "comex_jpy_g": 368.33,
     "comex_usd_oz": 72.1387,
@@ -507,8 +507,8 @@
       "tanaka_silver_buy": 426.36,
       "nihon_silver_buy": 426.36,
       "mitsubishi_silver_buy": 425.81,
-      "nanboya_sv1000": 418.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 418,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -534,7 +534,7 @@
     "date": "2026-03-20",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 401.98,
-    "db_jpy_g": 419.0,
+    "db_jpy_g": 419,
     "mspi_b_jpy_g": 613.27,
     "comex_jpy_g": 347.22,
     "comex_usd_oz": 68.0214,
@@ -545,8 +545,8 @@
       "tanaka_silver_buy": 375.76,
       "nihon_silver_buy": 426.36,
       "mitsubishi_silver_buy": 403.81,
-      "nanboya_sv1000": 418.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 418,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -583,8 +583,8 @@
       "tanaka_silver_buy": 374.33,
       "nihon_silver_buy": null,
       "mitsubishi_silver_buy": 370.48,
-      "nanboya_sv1000": 367.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 367,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -620,8 +620,8 @@
       "tanaka_silver_buy": 372.02,
       "nihon_silver_buy": 372.02,
       "mitsubishi_silver_buy": 374.88,
-      "nanboya_sv1000": 371.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 371,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -648,7 +648,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 403.74,
     "db_jpy_g": 407.5,
-    "mspi_b_jpy_g": 592.0,
+    "mspi_b_jpy_g": 592,
     "comex_jpy_g": 364.04,
     "comex_usd_oz": 71.2312,
     "usd_jpy": 158.96,
@@ -658,8 +658,8 @@
       "tanaka_silver_buy": 402.82,
       "nihon_silver_buy": 402.82,
       "mitsubishi_silver_buy": 405.57,
-      "nanboya_sv1000": 395.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 395,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -685,8 +685,8 @@
     "date": "2026-03-26",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 399.08,
-    "db_jpy_g": 406.0,
-    "mspi_b_jpy_g": 592.0,
+    "db_jpy_g": 406,
+    "mspi_b_jpy_g": 592,
     "comex_jpy_g": 352.48,
     "comex_usd_oz": 68.6841,
     "usd_jpy": 159.62,
@@ -696,8 +696,8 @@
       "tanaka_silver_buy": 399.63,
       "nihon_silver_buy": 399.63,
       "mitsubishi_silver_buy": 397.98,
-      "nanboya_sv1000": 392.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 392,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -724,7 +724,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 378.91,
     "db_jpy_g": 395.5,
-    "mspi_b_jpy_g": 562.0,
+    "mspi_b_jpy_g": 562,
     "comex_jpy_g": 358.66,
     "comex_usd_oz": 69.766,
     "usd_jpy": 159.9,
@@ -734,8 +734,8 @@
       "tanaka_silver_buy": 378.73,
       "nihon_silver_buy": 378.73,
       "mitsubishi_silver_buy": 379.28,
-      "nanboya_sv1000": 371.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 371,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -761,8 +761,8 @@
     "date": "2026-03-30",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 380.23,
-    "db_jpy_g": 396.0,
-    "mspi_b_jpy_g": 544.0,
+    "db_jpy_g": 396,
+    "mspi_b_jpy_g": 544,
     "comex_jpy_g": 357.88,
     "comex_usd_oz": 69.8064,
     "usd_jpy": 159.46,
@@ -772,8 +772,8 @@
       "tanaka_silver_buy": 380.05,
       "nihon_silver_buy": 380.05,
       "mitsubishi_silver_buy": 380.6,
-      "nanboya_sv1000": 372.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 372,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -799,8 +799,8 @@
     "date": "2026-03-31",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 396.4,
-    "db_jpy_g": 398.0,
-    "mspi_b_jpy_g": 609.0,
+    "db_jpy_g": 398,
+    "mspi_b_jpy_g": 609,
     "comex_jpy_g": 384.66,
     "comex_usd_oz": 75.0111,
     "usd_jpy": 159.5,
@@ -810,8 +810,8 @@
       "tanaka_silver_buy": 405.13,
       "nihon_silver_buy": 383.24,
       "mitsubishi_silver_buy": 400.84,
-      "nanboya_sv1000": 376.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 376,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -837,7 +837,7 @@
     "date": "2026-04-01",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 411.8,
-    "db_jpy_g": 412.0,
+    "db_jpy_g": 412,
     "mspi_b_jpy_g": 605.4,
     "comex_jpy_g": 384.93,
     "comex_usd_oz": 75.6232,
@@ -848,8 +848,8 @@
       "tanaka_silver_buy": 412.72,
       "nihon_silver_buy": 412.72,
       "mitsubishi_silver_buy": 409.97,
-      "nanboya_sv1000": 404.0,
-      "daikichi_sv1000": 420.0
+      "nanboya_sv1000": 404,
+      "daikichi_sv1000": 420
     },
     "cleaning": {
       "rs_components_used": [
@@ -875,7 +875,7 @@
     "date": "2026-04-02",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 393.76,
-    "db_jpy_g": 408.0,
+    "db_jpy_g": 408,
     "mspi_b_jpy_g": 587.33,
     "comex_jpy_g": 374.52,
     "comex_usd_oz": 72.988,
@@ -886,8 +886,8 @@
       "tanaka_silver_buy": 391.38,
       "nihon_silver_buy": 401.28,
       "mitsubishi_silver_buy": 388.63,
-      "nanboya_sv1000": 411.0,
-      "daikichi_sv1000": 405.0
+      "nanboya_sv1000": 411,
+      "daikichi_sv1000": 405
     },
     "cleaning": {
       "rs_components_used": [
@@ -913,7 +913,7 @@
     "date": "2026-04-03",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 402.23,
-    "db_jpy_g": 392.0,
+    "db_jpy_g": 392,
     "mspi_b_jpy_g": 568.33,
     "comex_jpy_g": 374.52,
     "comex_usd_oz": 72.988,
@@ -924,8 +924,8 @@
       "tanaka_silver_buy": 402.05,
       "nihon_silver_buy": 402.05,
       "mitsubishi_silver_buy": 402.6,
-      "nanboya_sv1000": 394.0,
-      "daikichi_sv1000": 390.0
+      "nanboya_sv1000": 394,
+      "daikichi_sv1000": 390
     },
     "cleaning": {
       "rs_components_used": [
@@ -951,7 +951,7 @@
     "date": "2026-04-06",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 400.84,
-    "db_jpy_g": 389.0,
+    "db_jpy_g": 389,
     "mspi_b_jpy_g": 567.5,
     "comex_jpy_g": 373.6,
     "comex_usd_oz": 72.8087,
@@ -962,8 +962,8 @@
       "tanaka_silver_buy": 399.19,
       "nihon_silver_buy": 399.19,
       "mitsubishi_silver_buy": 404.14,
-      "nanboya_sv1000": 391.0,
-      "daikichi_sv1000": 387.0
+      "nanboya_sv1000": 391,
+      "daikichi_sv1000": 387
     },
     "cleaning": {
       "rs_components_used": [
@@ -990,7 +990,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 402.16,
     "db_jpy_g": 387.5,
-    "mspi_b_jpy_g": 591.0,
+    "mspi_b_jpy_g": 591,
     "comex_jpy_g": 392.21,
     "comex_usd_oz": 76.3207,
     "usd_jpy": 159.84,
@@ -1000,8 +1000,8 @@
       "tanaka_silver_buy": 391.71,
       "nihon_silver_buy": 407.66,
       "mitsubishi_silver_buy": 407.11,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 395.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 395
     },
     "cleaning": {
       "rs_components_used": [
@@ -1038,8 +1038,8 @@
       "tanaka_silver_buy": 418.99,
       "nihon_silver_buy": 418.99,
       "mitsubishi_silver_buy": 437.14,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 405.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 405
     },
     "cleaning": {
       "rs_components_used": [
@@ -1074,10 +1074,10 @@
     "premium_pct": 4.71,
     "components": {
       "tanaka_silver_buy": 403.15,
-      "nihon_silver_buy": 209.0,
+      "nihon_silver_buy": 209,
       "mitsubishi_silver_buy": 423.5,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 391.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 391
     },
     "cleaning": {
       "rs_components_used": [
@@ -1085,7 +1085,7 @@
         "mitsubishi_silver_buy"
       ],
       "rs_outliers_excluded": {
-        "nihon_silver_buy": 209.0
+        "nihon_silver_buy": 209
       }
     },
     "data_quality": {
@@ -1104,7 +1104,7 @@
     "date": "2026-04-10",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 416.2,
-    "db_jpy_g": 400.0,
+    "db_jpy_g": 400,
     "mspi_b_jpy_g": 617.25,
     "comex_jpy_g": 388.94,
     "comex_usd_oz": 75.9934,
@@ -1115,8 +1115,8 @@
       "tanaka_silver_buy": 416.02,
       "nihon_silver_buy": 416.02,
       "mitsubishi_silver_buy": 416.57,
-      "nanboya_sv1000": 396.0,
-      "daikichi_sv1000": 404.0
+      "nanboya_sv1000": 396,
+      "daikichi_sv1000": 404
     },
     "cleaning": {
       "rs_components_used": [
@@ -1142,7 +1142,7 @@
     "date": "2026-04-13",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 410.56,
-    "db_jpy_g": 390.0,
+    "db_jpy_g": 390,
     "mspi_b_jpy_g": 616.75,
     "comex_jpy_g": 389.06,
     "comex_usd_oz": 75.7125,
@@ -1153,8 +1153,8 @@
       "tanaka_silver_buy": 409.64,
       "nihon_silver_buy": 409.64,
       "mitsubishi_silver_buy": 412.39,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 400.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 400
     },
     "cleaning": {
       "rs_components_used": [
@@ -1180,7 +1180,7 @@
     "date": "2026-04-14",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 416.57,
-    "db_jpy_g": 402.0,
+    "db_jpy_g": 402,
     "mspi_b_jpy_g": 549.33,
     "comex_jpy_g": 406.1,
     "comex_usd_oz": 79.5161,
@@ -1191,8 +1191,8 @@
       "tanaka_silver_buy": 409.64,
       "nihon_silver_buy": 420.31,
       "mitsubishi_silver_buy": 419.76,
-      "nanboya_sv1000": 391.0,
-      "daikichi_sv1000": 413.0
+      "nanboya_sv1000": 391,
+      "daikichi_sv1000": 413
     },
     "cleaning": {
       "rs_components_used": [
@@ -1229,8 +1229,8 @@
       "tanaka_silver_buy": 429.33,
       "nihon_silver_buy": 439.45,
       "mitsubishi_silver_buy": 442.75,
-      "nanboya_sv1000": 409.0,
-      "daikichi_sv1000": 428.0
+      "nanboya_sv1000": 409,
+      "daikichi_sv1000": 428
     },
     "cleaning": {
       "rs_components_used": [
@@ -1267,8 +1267,8 @@
       "tanaka_silver_buy": 437.8,
       "nihon_silver_buy": 441.76,
       "mitsubishi_silver_buy": 440.11,
-      "nanboya_sv1000": 411.0,
-      "daikichi_sv1000": 434.0
+      "nanboya_sv1000": 411,
+      "daikichi_sv1000": 434
     },
     "cleaning": {
       "rs_components_used": [
@@ -1305,8 +1305,8 @@
       "tanaka_silver_buy": 425.59,
       "nihon_silver_buy": 438.13,
       "mitsubishi_silver_buy": 437.58,
-      "nanboya_sv1000": 407.0,
-      "daikichi_sv1000": 428.0
+      "nanboya_sv1000": 407,
+      "daikichi_sv1000": 428
     },
     "cleaning": {
       "rs_components_used": [
@@ -1343,8 +1343,8 @@
       "tanaka_silver_buy": 429.11,
       "nihon_silver_buy": 441.76,
       "mitsubishi_silver_buy": 441.21,
-      "nanboya_sv1000": 411.0,
-      "daikichi_sv1000": 432.0
+      "nanboya_sv1000": 411,
+      "daikichi_sv1000": 432
     },
     "cleaning": {
       "rs_components_used": [
@@ -1381,8 +1381,8 @@
       "tanaka_silver_buy": 427.46,
       "nihon_silver_buy": 439.56,
       "mitsubishi_silver_buy": 436.81,
-      "nanboya_sv1000": 409.0,
-      "daikichi_sv1000": 426.0
+      "nanboya_sv1000": 409,
+      "daikichi_sv1000": 426
     },
     "cleaning": {
       "rs_components_used": [
@@ -1419,8 +1419,8 @@
       "tanaka_silver_buy": 425.48,
       "nihon_silver_buy": 430.21,
       "mitsubishi_silver_buy": 429.11,
-      "nanboya_sv1000": 400.0,
-      "daikichi_sv1000": 419.0
+      "nanboya_sv1000": 400,
+      "daikichi_sv1000": 419
     },
     "cleaning": {
       "rs_components_used": [
@@ -1457,8 +1457,8 @@
       "tanaka_silver_buy": 411.73,
       "nihon_silver_buy": 423.39,
       "mitsubishi_silver_buy": 426.14,
-      "nanboya_sv1000": 404.0,
-      "daikichi_sv1000": 421.0
+      "nanboya_sv1000": 404,
+      "daikichi_sv1000": 421
     },
     "cleaning": {
       "rs_components_used": [
@@ -1484,7 +1484,7 @@
     "date": "2026-04-24",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 412.32,
-    "db_jpy_g": 400.0,
+    "db_jpy_g": 400,
     "mspi_b_jpy_g": 568.67,
     "comex_jpy_g": 387.96,
     "comex_usd_oz": 75.6926,
@@ -1495,8 +1495,8 @@
       "tanaka_silver_buy": 406.12,
       "nihon_silver_buy": 414.59,
       "mitsubishi_silver_buy": 416.24,
-      "nanboya_sv1000": 392.0,
-      "daikichi_sv1000": 408.0
+      "nanboya_sv1000": 392,
+      "daikichi_sv1000": 408
     },
     "cleaning": {
       "rs_components_used": [
@@ -1523,7 +1523,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 416.39,
     "db_jpy_g": 400.5,
-    "mspi_b_jpy_g": 620.0,
+    "mspi_b_jpy_g": 620,
     "comex_jpy_g": 388.56,
     "comex_usd_oz": 75.9097,
     "usd_jpy": 159.21,
@@ -1533,8 +1533,8 @@
       "tanaka_silver_buy": 411.07,
       "nihon_silver_buy": 418.22,
       "mitsubishi_silver_buy": 419.87,
-      "nanboya_sv1000": 389.0,
-      "daikichi_sv1000": 412.0
+      "nanboya_sv1000": 389,
+      "daikichi_sv1000": 412
     },
     "cleaning": {
       "rs_components_used": [
@@ -1560,7 +1560,7 @@
     "date": "2026-04-28",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 408.54,
-    "db_jpy_g": 402.0,
+    "db_jpy_g": 402,
     "mspi_b_jpy_g": 519.33,
     "comex_jpy_g": 375.84,
     "comex_usd_oz": 73.181,
@@ -1571,8 +1571,8 @@
       "tanaka_silver_buy": 397.1,
       "nihon_silver_buy": 423.06,
       "mitsubishi_silver_buy": 405.46,
-      "nanboya_sv1000": 394.0,
-      "daikichi_sv1000": 410.0
+      "nanboya_sv1000": 394,
+      "daikichi_sv1000": 410
     },
     "cleaning": {
       "rs_components_used": [
@@ -1598,7 +1598,7 @@
     "date": "2026-04-29",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 408.54,
-    "db_jpy_g": 402.0,
+    "db_jpy_g": 402,
     "mspi_b_jpy_g": 522.67,
     "comex_jpy_g": 367.87,
     "comex_usd_oz": 71.6068,
@@ -1609,8 +1609,8 @@
       "tanaka_silver_buy": 397.1,
       "nihon_silver_buy": 423.06,
       "mitsubishi_silver_buy": 405.46,
-      "nanboya_sv1000": 394.0,
-      "daikichi_sv1000": 410.0
+      "nanboya_sv1000": 394,
+      "daikichi_sv1000": 410
     },
     "cleaning": {
       "rs_components_used": [
@@ -1636,8 +1636,8 @@
     "date": "2026-04-30",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 400.77,
-    "db_jpy_g": 391.0,
-    "mspi_b_jpy_g": 546.0,
+    "db_jpy_g": 391,
+    "mspi_b_jpy_g": 546,
     "comex_jpy_g": 373.08,
     "comex_usd_oz": 74.1191,
     "usd_jpy": 156.56,
@@ -1647,8 +1647,8 @@
       "tanaka_silver_buy": 400.51,
       "nihon_silver_buy": 400.62,
       "mitsubishi_silver_buy": 401.17,
-      "nanboya_sv1000": 394.0,
-      "daikichi_sv1000": 388.0
+      "nanboya_sv1000": 394,
+      "daikichi_sv1000": 388
     },
     "cleaning": {
       "rs_components_used": [
@@ -1674,7 +1674,7 @@
     "date": "2026-05-01",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 399.63,
-    "db_jpy_g": 388.0,
+    "db_jpy_g": 388,
     "mspi_b_jpy_g": 508.33,
     "comex_jpy_g": 379.31,
     "comex_usd_oz": 75.3569,
@@ -1685,8 +1685,8 @@
       "tanaka_silver_buy": 389.4,
       "nihon_silver_buy": 408.32,
       "mitsubishi_silver_buy": 401.17,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 396.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 396
     },
     "cleaning": {
       "rs_components_used": [
@@ -1712,7 +1712,7 @@
     "date": "2026-05-04",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 399.63,
-    "db_jpy_g": 388.0,
+    "db_jpy_g": 388,
     "mspi_b_jpy_g": 522.33,
     "comex_jpy_g": 367.14,
     "comex_usd_oz": 72.6791,
@@ -1723,8 +1723,8 @@
       "tanaka_silver_buy": 389.4,
       "nihon_silver_buy": 408.32,
       "mitsubishi_silver_buy": 401.17,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 396.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 396
     },
     "cleaning": {
       "rs_components_used": [
@@ -1750,7 +1750,7 @@
     "date": "2026-05-05",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 399.63,
-    "db_jpy_g": 388.0,
+    "db_jpy_g": 388,
     "mspi_b_jpy_g": 557.67,
     "comex_jpy_g": 375.02,
     "comex_usd_oz": 73.9144,
@@ -1761,8 +1761,8 @@
       "tanaka_silver_buy": 389.4,
       "nihon_silver_buy": 408.32,
       "mitsubishi_silver_buy": 401.17,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 396.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 396
     },
     "cleaning": {
       "rs_components_used": [
@@ -1788,19 +1788,19 @@
     "date": "2026-05-06",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 399.63,
-    "db_jpy_g": 388.0,
+    "db_jpy_g": 388,
     "mspi_b_jpy_g": 506.33,
     "comex_jpy_g": 388.82,
     "comex_usd_oz": 77.4193,
     "usd_jpy": 156.21,
     "jpmi_ag_jpy_g": 412.15,
-    "premium_pct": 6.0,
+    "premium_pct": 6,
     "components": {
       "tanaka_silver_buy": 389.4,
       "nihon_silver_buy": 408.32,
       "mitsubishi_silver_buy": 401.17,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 396.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 396
     },
     "cleaning": {
       "rs_components_used": [
@@ -1837,8 +1837,8 @@
       "tanaka_silver_buy": 426.36,
       "nihon_silver_buy": 422.18,
       "mitsubishi_silver_buy": 426.03,
-      "nanboya_sv1000": 393.0,
-      "daikichi_sv1000": 412.0
+      "nanboya_sv1000": 393,
+      "daikichi_sv1000": 412
     },
     "cleaning": {
       "rs_components_used": [
@@ -1865,7 +1865,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 430.72,
     "db_jpy_g": 412.5,
-    "mspi_b_jpy_g": 511.0,
+    "mspi_b_jpy_g": 511,
     "comex_jpy_g": 405.14,
     "comex_usd_oz": 80.3858,
     "usd_jpy": 156.76,
@@ -1875,8 +1875,8 @@
       "tanaka_silver_buy": 426.58,
       "nihon_silver_buy": 434.17,
       "mitsubishi_silver_buy": 431.42,
-      "nanboya_sv1000": 403.0,
-      "daikichi_sv1000": 422.0
+      "nanboya_sv1000": 403,
+      "daikichi_sv1000": 422
     },
     "cleaning": {
       "rs_components_used": [
@@ -1902,7 +1902,7 @@
     "date": "2026-05-11",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 436.55,
-    "db_jpy_g": 420.0,
+    "db_jpy_g": 420,
     "mspi_b_jpy_g": 520.33,
     "comex_jpy_g": 439.07,
     "comex_usd_oz": 86.9073,
@@ -1913,8 +1913,8 @@
       "tanaka_silver_buy": 431.42,
       "nihon_silver_buy": 439.67,
       "mitsubishi_silver_buy": 438.57,
-      "nanboya_sv1000": 409.0,
-      "daikichi_sv1000": 431.0
+      "nanboya_sv1000": 409,
+      "daikichi_sv1000": 431
     },
     "cleaning": {
       "rs_components_used": [
@@ -1941,7 +1941,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 466.03,
     "db_jpy_g": 453.5,
-    "mspi_b_jpy_g": 542.0,
+    "mspi_b_jpy_g": 542,
     "comex_jpy_g": 439.94,
     "comex_usd_oz": 86.8309,
     "usd_jpy": 157.59,
@@ -1951,8 +1951,8 @@
       "tanaka_silver_buy": 457.05,
       "nihon_silver_buy": 477.4,
       "mitsubishi_silver_buy": 463.65,
-      "nanboya_sv1000": 444.0,
-      "daikichi_sv1000": 463.0
+      "nanboya_sv1000": 444,
+      "daikichi_sv1000": 463
     },
     "cleaning": {
       "rs_components_used": [
@@ -1979,7 +1979,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 476.3,
     "db_jpy_g": 456.5,
-    "mspi_b_jpy_g": 521.0,
+    "mspi_b_jpy_g": 521,
     "comex_jpy_g": 444.68,
     "comex_usd_oz": 87.6663,
     "usd_jpy": 157.77,
@@ -1989,8 +1989,8 @@
       "tanaka_silver_buy": 468.6,
       "nihon_silver_buy": 480.7,
       "mitsubishi_silver_buy": 479.6,
-      "nanboya_sv1000": 447.0,
-      "daikichi_sv1000": 466.0
+      "nanboya_sv1000": 447,
+      "daikichi_sv1000": 466
     },
     "cleaning": {
       "rs_components_used": [
@@ -2016,7 +2016,7 @@
     "date": "2026-05-14",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 477.36,
-    "db_jpy_g": 458.0,
+    "db_jpy_g": 458,
     "mspi_b_jpy_g": 517.33,
     "comex_jpy_g": 423.49,
     "comex_usd_oz": 83.3936,
@@ -2027,8 +2027,8 @@
       "tanaka_silver_buy": 471.68,
       "nihon_silver_buy": 479.93,
       "mitsubishi_silver_buy": 480.48,
-      "nanboya_sv1000": 446.0,
-      "daikichi_sv1000": 470.0
+      "nanboya_sv1000": 446,
+      "daikichi_sv1000": 470
     },
     "cleaning": {
       "rs_components_used": [
@@ -2055,7 +2055,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 441.25,
     "db_jpy_g": 446.5,
-    "mspi_b_jpy_g": 548.0,
+    "mspi_b_jpy_g": 548,
     "comex_jpy_g": 387.3,
     "comex_usd_oz": 75.9785,
     "usd_jpy": 158.55,
@@ -2065,8 +2065,8 @@
       "tanaka_silver_buy": 425.7,
       "nihon_silver_buy": 456.17,
       "mitsubishi_silver_buy": 441.87,
-      "nanboya_sv1000": 446.0,
-      "daikichi_sv1000": 447.0
+      "nanboya_sv1000": 446,
+      "daikichi_sv1000": 447
     },
     "cleaning": {
       "rs_components_used": [
@@ -2092,7 +2092,7 @@
     "date": "2026-05-18",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 412.9,
-    "db_jpy_g": 396.0,
+    "db_jpy_g": 396,
     "mspi_b_jpy_g": 481.67,
     "comex_jpy_g": 401.74,
     "comex_usd_oz": 78.702,
@@ -2103,8 +2103,8 @@
       "tanaka_silver_buy": 413.82,
       "nihon_silver_buy": 412.72,
       "mitsubishi_silver_buy": 412.17,
-      "nanboya_sv1000": 387.0,
-      "daikichi_sv1000": 405.0
+      "nanboya_sv1000": 387,
+      "daikichi_sv1000": 405
     },
     "cleaning": {
       "rs_components_used": [
@@ -2130,7 +2130,7 @@
     "date": "2026-05-19",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 422.14,
-    "db_jpy_g": 411.0,
+    "db_jpy_g": 411,
     "mspi_b_jpy_g": 525.33,
     "comex_jpy_g": 378.09,
     "comex_usd_oz": 73.9106,
@@ -2141,8 +2141,8 @@
       "tanaka_silver_buy": 411.18,
       "nihon_silver_buy": 432.85,
       "mitsubishi_silver_buy": 422.4,
-      "nanboya_sv1000": 403.0,
-      "daikichi_sv1000": 419.0
+      "nanboya_sv1000": 403,
+      "daikichi_sv1000": 419
     },
     "cleaning": {
       "rs_components_used": [
@@ -2168,7 +2168,7 @@
     "date": "2026-05-20",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 410.96,
-    "db_jpy_g": 393.0,
+    "db_jpy_g": 393,
     "mspi_b_jpy_g": 539.67,
     "comex_jpy_g": 386.61,
     "comex_usd_oz": 75.6142,
@@ -2179,8 +2179,8 @@
       "tanaka_silver_buy": 414.7,
       "nihon_silver_buy": 413.49,
       "mitsubishi_silver_buy": 404.69,
-      "nanboya_sv1000": 384.0,
-      "daikichi_sv1000": 402.0
+      "nanboya_sv1000": 384,
+      "daikichi_sv1000": 402
     },
     "cleaning": {
       "rs_components_used": [
@@ -2206,7 +2206,7 @@
     "date": "2026-05-21",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 414.44,
-    "db_jpy_g": 400.0,
+    "db_jpy_g": 400,
     "mspi_b_jpy_g": 540.67,
     "comex_jpy_g": 391.86,
     "comex_usd_oz": 76.588,
@@ -2217,8 +2217,8 @@
       "tanaka_silver_buy": 404.36,
       "nihon_silver_buy": 420.31,
       "mitsubishi_silver_buy": 418.66,
-      "nanboya_sv1000": 391.0,
-      "daikichi_sv1000": 409.0
+      "nanboya_sv1000": 391,
+      "daikichi_sv1000": 409
     },
     "cleaning": {
       "rs_components_used": [
@@ -2244,7 +2244,7 @@
     "date": "2026-05-22",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 419.25,
-    "db_jpy_g": 405.0,
+    "db_jpy_g": 405,
     "mspi_b_jpy_g": 442.5,
     "comex_jpy_g": 386.38,
     "comex_usd_oz": 75.5122,
@@ -2255,8 +2255,8 @@
       "tanaka_silver_buy": 410.63,
       "nihon_silver_buy": 423.28,
       "mitsubishi_silver_buy": 423.83,
-      "nanboya_sv1000": 397.0,
-      "daikichi_sv1000": 413.0
+      "nanboya_sv1000": 397,
+      "daikichi_sv1000": 413
     },
     "cleaning": {
       "rs_components_used": [
@@ -2293,8 +2293,8 @@
       "tanaka_silver_buy": 421.52,
       "nihon_silver_buy": 432.63,
       "mitsubishi_silver_buy": 433.07,
-      "nanboya_sv1000": 407.0,
-      "daikichi_sv1000": 424.0
+      "nanboya_sv1000": 407,
+      "daikichi_sv1000": 424
     },
     "cleaning": {
       "rs_components_used": [
@@ -2321,7 +2321,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 422.31,
     "db_jpy_g": 408.5,
-    "mspi_b_jpy_g": 506.0,
+    "mspi_b_jpy_g": 506,
     "comex_jpy_g": 395.74,
     "comex_usd_oz": 77.3123,
     "usd_jpy": 159.21,
@@ -2331,8 +2331,8 @@
       "tanaka_silver_buy": 412.17,
       "nihon_silver_buy": 426.76,
       "mitsubishi_silver_buy": 428.01,
-      "nanboya_sv1000": 400.0,
-      "daikichi_sv1000": 417.0
+      "nanboya_sv1000": 400,
+      "daikichi_sv1000": 417
     },
     "cleaning": {
       "rs_components_used": [
@@ -2358,8 +2358,8 @@
     "date": "2026-05-27",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 420.49,
-    "db_jpy_g": 410.0,
-    "mspi_b_jpy_g": 514.0,
+    "db_jpy_g": 410,
+    "mspi_b_jpy_g": 514,
     "comex_jpy_g": 382.72,
     "comex_usd_oz": 74.6703,
     "usd_jpy": 159.42,
@@ -2369,8 +2369,8 @@
       "tanaka_silver_buy": 405.9,
       "nihon_silver_buy": 426.91,
       "mitsubishi_silver_buy": 428.67,
-      "nanboya_sv1000": 402.0,
-      "daikichi_sv1000": 418.0
+      "nanboya_sv1000": 402,
+      "daikichi_sv1000": 418
     },
     "cleaning": {
       "rs_components_used": [
@@ -2396,7 +2396,7 @@
     "date": "2026-05-28",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 402.78,
-    "db_jpy_g": 403.0,
+    "db_jpy_g": 403,
     "mspi_b_jpy_g": 487.33,
     "comex_jpy_g": 387.94,
     "comex_usd_oz": 75.6697,
@@ -2407,8 +2407,8 @@
       "tanaka_silver_buy": 397.87,
       "nihon_silver_buy": 405.13,
       "mitsubishi_silver_buy": 405.35,
-      "nanboya_sv1000": 402.0,
-      "daikichi_sv1000": 404.0
+      "nanboya_sv1000": 402,
+      "daikichi_sv1000": 404
     },
     "cleaning": {
       "rs_components_used": [
@@ -2434,8 +2434,8 @@
     "date": "2026-05-29",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 415.47,
-    "db_jpy_g": 403.0,
-    "mspi_b_jpy_g": 528.0,
+    "db_jpy_g": 403,
+    "mspi_b_jpy_g": 528,
     "comex_jpy_g": 385.51,
     "comex_usd_oz": 75.2854,
     "usd_jpy": 159.27,
@@ -2445,8 +2445,8 @@
       "tanaka_silver_buy": 408.1,
       "nihon_silver_buy": 418.11,
       "mitsubishi_silver_buy": 420.2,
-      "nanboya_sv1000": 395.0,
-      "daikichi_sv1000": 411.0
+      "nanboya_sv1000": 395,
+      "daikichi_sv1000": 411
     },
     "cleaning": {
       "rs_components_used": [
@@ -2472,8 +2472,8 @@
     "date": "2026-06-01",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 415.69,
-    "db_jpy_g": 402.0,
-    "mspi_b_jpy_g": 490.0,
+    "db_jpy_g": 402,
+    "mspi_b_jpy_g": 490,
     "comex_jpy_g": 384.81,
     "comex_usd_oz": 75.0451,
     "usd_jpy": 159.49,
@@ -2483,8 +2483,8 @@
       "tanaka_silver_buy": 413.38,
       "nihon_silver_buy": 416.57,
       "mitsubishi_silver_buy": 417.12,
-      "nanboya_sv1000": 395.0,
-      "daikichi_sv1000": 409.0
+      "nanboya_sv1000": 395,
+      "daikichi_sv1000": 409
     },
     "cleaning": {
       "rs_components_used": [
@@ -2511,7 +2511,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 418.44,
     "db_jpy_g": 400.5,
-    "mspi_b_jpy_g": 494.0,
+    "mspi_b_jpy_g": 494,
     "comex_jpy_g": 384.05,
     "comex_usd_oz": 74.775,
     "usd_jpy": 159.75,
@@ -2521,8 +2521,8 @@
       "tanaka_silver_buy": 418.99,
       "nihon_silver_buy": 415.14,
       "mitsubishi_silver_buy": 421.19,
-      "nanboya_sv1000": 391.0,
-      "daikichi_sv1000": 410.0
+      "nanboya_sv1000": 391,
+      "daikichi_sv1000": 410
     },
     "cleaning": {
       "rs_components_used": [
@@ -2548,8 +2548,8 @@
     "date": "2026-06-03",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 411.4,
-    "db_jpy_g": 399.0,
-    "mspi_b_jpy_g": 491.0,
+    "db_jpy_g": 399,
+    "mspi_b_jpy_g": 491,
     "comex_jpy_g": 374.33,
     "comex_usd_oz": 72.8323,
     "usd_jpy": 159.86,
@@ -2559,8 +2559,8 @@
       "tanaka_silver_buy": 402.05,
       "nihon_silver_buy": 415.8,
       "mitsubishi_silver_buy": 416.35,
-      "nanboya_sv1000": 391.0,
-      "daikichi_sv1000": 407.0
+      "nanboya_sv1000": 391,
+      "daikichi_sv1000": 407
     },
     "cleaning": {
       "rs_components_used": [
@@ -2586,8 +2586,8 @@
     "date": "2026-06-04",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 402.12,
-    "db_jpy_g": 389.0,
-    "mspi_b_jpy_g": 502.0,
+    "db_jpy_g": 389,
+    "mspi_b_jpy_g": 502,
     "comex_jpy_g": 379.78,
     "comex_usd_oz": 73.9204,
     "usd_jpy": 159.8,
@@ -2597,8 +2597,8 @@
       "tanaka_silver_buy": 397.54,
       "nihon_silver_buy": 403.04,
       "mitsubishi_silver_buy": 405.79,
-      "nanboya_sv1000": 379.0,
-      "daikichi_sv1000": 399.0
+      "nanboya_sv1000": 379,
+      "daikichi_sv1000": 399
     },
     "cleaning": {
       "rs_components_used": [
@@ -2625,7 +2625,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 404.47,
     "db_jpy_g": 388.5,
-    "mspi_b_jpy_g": 533.0,
+    "mspi_b_jpy_g": 533,
     "comex_jpy_g": 348.67,
     "comex_usd_oz": 67.8397,
     "usd_jpy": 159.86,
@@ -2635,8 +2635,8 @@
       "tanaka_silver_buy": 398.53,
       "nihon_silver_buy": 405.9,
       "mitsubishi_silver_buy": 408.98,
-      "nanboya_sv1000": 380.0,
-      "daikichi_sv1000": 397.0
+      "nanboya_sv1000": 380,
+      "daikichi_sv1000": 397
     },
     "cleaning": {
       "rs_components_used": [
@@ -2662,7 +2662,7 @@
     "date": "2026-06-08",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 370.19,
-    "db_jpy_g": 372.0,
+    "db_jpy_g": 372,
     "mspi_b_jpy_g": 480.33,
     "comex_jpy_g": 350.51,
     "comex_usd_oz": 68.1508,
@@ -2673,8 +2673,8 @@
       "tanaka_silver_buy": 363.33,
       "nihon_silver_buy": 372.9,
       "mitsubishi_silver_buy": 374.33,
-      "nanboya_sv1000": 374.0,
-      "daikichi_sv1000": 370.0
+      "nanboya_sv1000": 374,
+      "daikichi_sv1000": 370
     },
     "cleaning": {
       "rs_components_used": [
@@ -2701,7 +2701,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 372.75,
     "db_jpy_g": 358.5,
-    "mspi_b_jpy_g": 500.0,
+    "mspi_b_jpy_g": 500,
     "comex_jpy_g": 334.48,
     "comex_usd_oz": 64.9569,
     "usd_jpy": 160.16,
@@ -2711,8 +2711,8 @@
       "tanaka_silver_buy": 370.04,
       "nihon_silver_buy": 373.78,
       "mitsubishi_silver_buy": 374.44,
-      "nanboya_sv1000": 350.0,
-      "daikichi_sv1000": 367.0
+      "nanboya_sv1000": 350,
+      "daikichi_sv1000": 367
     },
     "cleaning": {
       "rs_components_used": [
@@ -2749,8 +2749,8 @@
       "tanaka_silver_buy": 351.34,
       "nihon_silver_buy": 357.5,
       "mitsubishi_silver_buy": 357.61,
-      "nanboya_sv1000": 350.0,
-      "daikichi_sv1000": 353.0
+      "nanboya_sv1000": 350,
+      "daikichi_sv1000": 353
     },
     "cleaning": {
       "rs_components_used": [
@@ -2776,8 +2776,8 @@
     "date": "2026-06-11",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 351.49,
-    "db_jpy_g": 335.0,
-    "mspi_b_jpy_g": 471.0,
+    "db_jpy_g": 335,
+    "mspi_b_jpy_g": 471,
     "comex_jpy_g": 349.02,
     "comex_usd_oz": 67.6202,
     "usd_jpy": 160.54,
@@ -2787,8 +2787,8 @@
       "tanaka_silver_buy": 349.47,
       "nihon_silver_buy": 350.02,
       "mitsubishi_silver_buy": 354.97,
-      "nanboya_sv1000": 327.0,
-      "daikichi_sv1000": 343.0
+      "nanboya_sv1000": 327,
+      "daikichi_sv1000": 343
     },
     "cleaning": {
       "rs_components_used": [
@@ -2814,7 +2814,7 @@
     "date": "2026-06-12",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 368.02,
-    "db_jpy_g": 346.0,
+    "db_jpy_g": 346,
     "mspi_b_jpy_g": 495.67,
     "comex_jpy_g": 349.11,
     "comex_usd_oz": 67.7812,
@@ -2825,8 +2825,8 @@
       "tanaka_silver_buy": 359.92,
       "nihon_silver_buy": 374.33,
       "mitsubishi_silver_buy": 369.82,
-      "nanboya_sv1000": 327.0,
-      "daikichi_sv1000": 365.0
+      "nanboya_sv1000": 327,
+      "daikichi_sv1000": 365
     },
     "cleaning": {
       "rs_components_used": [
@@ -2852,19 +2852,19 @@
     "date": "2026-06-15",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 387.64,
-    "db_jpy_g": 373.0,
+    "db_jpy_g": 373,
     "mspi_b_jpy_g": 492.67,
     "comex_jpy_g": 359.88,
     "comex_usd_oz": 69.8766,
     "usd_jpy": 160.19,
-    "jpmi_ag_jpy_g": 399.0,
+    "jpmi_ag_jpy_g": 399,
     "premium_pct": 10.87,
     "components": {
       "tanaka_silver_buy": 382.69,
       "nihon_silver_buy": 388.74,
       "mitsubishi_silver_buy": 391.49,
-      "nanboya_sv1000": 365.0,
-      "daikichi_sv1000": 381.0
+      "nanboya_sv1000": 365,
+      "daikichi_sv1000": 381
     },
     "cleaning": {
       "rs_components_used": [
@@ -2891,7 +2891,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 385.77,
     "db_jpy_g": 368.5,
-    "mspi_b_jpy_g": 511.0,
+    "mspi_b_jpy_g": 511,
     "comex_jpy_g": 361.1,
     "comex_usd_oz": 70.0304,
     "usd_jpy": 160.38,
@@ -2901,8 +2901,8 @@
       "tanaka_silver_buy": 382.58,
       "nihon_silver_buy": 386.65,
       "mitsubishi_silver_buy": 388.08,
-      "nanboya_sv1000": 361.0,
-      "daikichi_sv1000": 376.0
+      "nanboya_sv1000": 361,
+      "daikichi_sv1000": 376
     },
     "cleaning": {
       "rs_components_used": [
@@ -2928,8 +2928,8 @@
     "date": "2026-06-17",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 387.46,
-    "db_jpy_g": 371.0,
-    "mspi_b_jpy_g": 506.0,
+    "db_jpy_g": 371,
+    "mspi_b_jpy_g": 506,
     "comex_jpy_g": 350.19,
     "comex_usd_oz": 67.9442,
     "usd_jpy": 160.31,
@@ -2939,8 +2939,8 @@
       "tanaka_silver_buy": 383.02,
       "nihon_silver_buy": 389.07,
       "mitsubishi_silver_buy": 390.28,
-      "nanboya_sv1000": 361.0,
-      "daikichi_sv1000": 381.0
+      "nanboya_sv1000": 361,
+      "daikichi_sv1000": 381
     },
     "cleaning": {
       "rs_components_used": [
@@ -2967,7 +2967,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 380.82,
     "db_jpy_g": 368.5,
-    "mspi_b_jpy_g": 454.0,
+    "mspi_b_jpy_g": 454,
     "comex_jpy_g": 338.07,
     "comex_usd_oz": 65.34,
     "usd_jpy": 160.93,
@@ -2977,8 +2977,8 @@
       "tanaka_silver_buy": 373.12,
       "nihon_silver_buy": 384.12,
       "mitsubishi_silver_buy": 385.22,
-      "nanboya_sv1000": 360.0,
-      "daikichi_sv1000": 377.0
+      "nanboya_sv1000": 360,
+      "daikichi_sv1000": 377
     },
     "cleaning": {
       "rs_components_used": [
@@ -3015,8 +3015,8 @@
       "tanaka_silver_buy": 355.52,
       "nihon_silver_buy": 357.5,
       "mitsubishi_silver_buy": 356.62,
-      "nanboya_sv1000": 360.0,
-      "daikichi_sv1000": 357.0
+      "nanboya_sv1000": 360,
+      "daikichi_sv1000": 357
     },
     "cleaning": {
       "rs_components_used": [
@@ -3053,8 +3053,8 @@
       "tanaka_silver_buy": 363.88,
       "nihon_silver_buy": 364.76,
       "mitsubishi_silver_buy": 373.67,
-      "daikichi_sv1000": 357.0,
-      "nanboya_sv1000": 340.0
+      "daikichi_sv1000": 357,
+      "nanboya_sv1000": 340
     },
     "cleaning": {
       "rs_components_used": [
@@ -3081,8 +3081,8 @@
     "date": "2026-06-23",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 348.81,
-    "db_jpy_g": 346.0,
-    "mspi_b_jpy_g": 472.0,
+    "db_jpy_g": 346,
+    "mspi_b_jpy_g": 472,
     "comex_jpy_g": 323.44,
     "comex_usd_oz": 61.4117,
     "usd_jpy": 161.53,
@@ -3092,8 +3092,8 @@
       "tanaka_silver_buy": 337.37,
       "nihon_silver_buy": 357.83,
       "mitsubishi_silver_buy": 351.23,
-      "daikichi_sv1000": 353.0,
-      "nanboya_sv1000": 339.0
+      "daikichi_sv1000": 353,
+      "nanboya_sv1000": 339
     },
     "cleaning": {
       "rs_components_used": [
@@ -3120,7 +3120,7 @@
     "date": "2026-06-24",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 340.08,
-    "db_jpy_g": 327.0,
+    "db_jpy_g": 327,
     "mspi_b_jpy_g": 457.5,
     "comex_jpy_g": 311.08,
     "comex_usd_oz": 57.5419,
@@ -3130,9 +3130,9 @@
     "components": {
       "tanaka_silver_buy": 336.49,
       "nihon_silver_buy": 342.76,
-      "mitsubishi_silver_buy": 341.0,
-      "daikichi_sv1000": 334.0,
-      "nanboya_sv1000": 320.0
+      "mitsubishi_silver_buy": 341,
+      "daikichi_sv1000": 334,
+      "nanboya_sv1000": 320
     },
     "cleaning": {
       "rs_components_used": [
@@ -3159,8 +3159,8 @@
     "date": "2026-06-25",
     "observation_time_jst": "19:00",
     "rs_jpy_g": 314.45,
-    "db_jpy_g": 309.0,
-    "mspi_b_jpy_g": 472.0,
+    "db_jpy_g": 309,
+    "mspi_b_jpy_g": 472,
     "comex_jpy_g": 298.25,
     "comex_usd_oz": 57.8888,
     "usd_jpy": 161.85,
@@ -3170,8 +3170,8 @@
       "tanaka_silver_buy": 304.48,
       "nihon_silver_buy": 320.1,
       "mitsubishi_silver_buy": 318.78,
-      "daikichi_sv1000": 315.0,
-      "nanboya_sv1000": 303.0
+      "daikichi_sv1000": 315,
+      "nanboya_sv1000": 303
     },
     "cleaning": {
       "rs_components_used": [
@@ -3199,7 +3199,7 @@
     "observation_time_jst": "19:00",
     "rs_jpy_g": 314.38,
     "db_jpy_g": 309.5,
-    "mspi_b_jpy_g": 482.0,
+    "mspi_b_jpy_g": 482,
     "comex_jpy_g": 303.3,
     "comex_usd_oz": 58.9244,
     "usd_jpy": 161.65,
@@ -3209,8 +3209,8 @@
       "tanaka_silver_buy": 319.22,
       "nihon_silver_buy": 311.3,
       "mitsubishi_silver_buy": 312.62,
-      "daikichi_sv1000": 316.0,
-      "nanboya_sv1000": 303.0
+      "daikichi_sv1000": 316,
+      "nanboya_sv1000": 303
     },
     "cleaning": {
       "rs_components_used": [
@@ -3239,16 +3239,16 @@
     "updated_at_utc": "2026-06-29T14:19:08+00:00",
     "jpmi_ag_jpy_g": 360.32,
     "rs_jpy_g": 322.96,
-    "db_jpy_g": 315.0,
-    "mspi_b_jpy_g": 443.0,
+    "db_jpy_g": 315,
+    "mspi_b_jpy_g": 443,
     "comex_jpy_g": 302.3,
     "premium_pct": 19.19,
     "components": {
       "tanaka_silver_buy": 317.79,
       "nihon_silver_buy": 325.82,
       "mitsubishi_silver_buy": 325.27,
-      "daikichi_sv1000": 315.0,
-      "nanboya_sv1000": 315.0
+      "daikichi_sv1000": 315,
+      "nanboya_sv1000": 315
     },
     "data_quality": {
       "has_rs": true,
@@ -3273,8 +3273,8 @@
       "tanaka_silver_buy": 321.75,
       "nihon_silver_buy": 318.23,
       "mitsubishi_silver_buy": 319.55,
-      "daikichi_sv1000": 316.0,
-      "nanboya_sv1000": 315.0
+      "daikichi_sv1000": 316,
+      "nanboya_sv1000": 315
     },
     "data_quality": {
       "has_rs": true,
@@ -3292,15 +3292,15 @@
     "jpmi_ag_jpy_g": 366.23,
     "rs_jpy_g": 323.18,
     "db_jpy_g": 311.5,
-    "mspi_b_jpy_g": 464.0,
+    "mspi_b_jpy_g": 464,
     "comex_jpy_g": 306.68,
     "premium_pct": 19.42,
     "components": {
       "tanaka_silver_buy": 314.82,
       "nihon_silver_buy": 327.25,
       "mitsubishi_silver_buy": 327.47,
-      "daikichi_sv1000": 319.0,
-      "nanboya_sv1000": 304.0
+      "daikichi_sv1000": 319,
+      "nanboya_sv1000": 304
     },
     "data_quality": {
       "has_rs": true,
@@ -3318,15 +3318,15 @@
     "jpmi_ag_jpy_g": 363.84,
     "rs_jpy_g": 332.02,
     "db_jpy_g": 319.5,
-    "mspi_b_jpy_g": 440.0,
+    "mspi_b_jpy_g": 440,
     "comex_jpy_g": 313.31,
     "premium_pct": 16.13,
     "components": {
       "tanaka_silver_buy": 328.24,
       "nihon_silver_buy": 331.43,
       "mitsubishi_silver_buy": 336.38,
-      "daikichi_sv1000": 328.0,
-      "nanboya_sv1000": 311.0
+      "daikichi_sv1000": 328,
+      "nanboya_sv1000": 311
     },
     "data_quality": {
       "has_rs": true,
@@ -3351,8 +3351,8 @@
       "tanaka_silver_buy": 343.64,
       "nihon_silver_buy": 340.45,
       "mitsubishi_silver_buy": 345.84,
-      "daikichi_sv1000": 338.0,
-      "nanboya_sv1000": 319.0
+      "daikichi_sv1000": 338,
+      "nanboya_sv1000": 319
     },
     "data_quality": {
       "has_rs": true,
@@ -3370,15 +3370,15 @@
     "jpmi_ag_jpy_g": 369.81,
     "rs_jpy_g": 346.94,
     "db_jpy_g": 332.5,
-    "mspi_b_jpy_g": 430.0,
+    "mspi_b_jpy_g": 430,
     "comex_jpy_g": 321.01,
     "premium_pct": 15.2,
     "components": {
       "tanaka_silver_buy": 339.35,
       "nihon_silver_buy": 350.46,
       "mitsubishi_silver_buy": 351.01,
-      "daikichi_sv1000": 340.0,
-      "nanboya_sv1000": 325.0
+      "daikichi_sv1000": 340,
+      "nanboya_sv1000": 325
     },
     "data_quality": {
       "has_rs": true,
@@ -3395,7 +3395,7 @@
     "updated_at_utc": "2026-07-07T12:39:23+00:00",
     "jpmi_ag_jpy_g": 361.62,
     "rs_jpy_g": 337.37,
-    "db_jpy_g": 330.0,
+    "db_jpy_g": 330,
     "mspi_b_jpy_g": 417.5,
     "comex_jpy_g": 317.85,
     "comex_usd_oz": 60.899,
@@ -3406,8 +3406,8 @@
       "tanaka_silver_buy": 333.41,
       "nihon_silver_buy": 338.03,
       "mitsubishi_silver_buy": 340.67,
-      "daikichi_sv1000": 337.0,
-      "nanboya_sv1000": 323.0
+      "daikichi_sv1000": 337,
+      "nanboya_sv1000": 323
     },
     "data_quality": {
       "has_rs": true,
@@ -3437,8 +3437,8 @@
       "tanaka_silver_buy": 330.88,
       "nihon_silver_buy": 337.92,
       "mitsubishi_silver_buy": 336.27,
-      "daikichi_sv1000": 331.0,
-      "nanboya_sv1000": 314.0
+      "daikichi_sv1000": 331,
+      "nanboya_sv1000": 314
     },
     "data_quality": {
       "has_rs": true,
@@ -3458,7 +3458,7 @@
     "jpmi_ag_jpy_g": 346.69,
     "rs_jpy_g": 325.56,
     "db_jpy_g": 313.5,
-    "mspi_b_jpy_g": 401.0,
+    "mspi_b_jpy_g": 401,
     "comex_jpy_g": 309.21,
     "comex_usd_oz": 59.1884,
     "comex_usd_oz_source": "prices_json",
@@ -3468,8 +3468,8 @@
       "tanaka_silver_buy": 323.29,
       "nihon_silver_buy": 326.48,
       "mitsubishi_silver_buy": 326.92,
-      "daikichi_sv1000": 320.0,
-      "nanboya_sv1000": 307.0
+      "daikichi_sv1000": 320,
+      "nanboya_sv1000": 307
     },
     "data_quality": {
       "has_rs": true,
@@ -3499,8 +3499,8 @@
       "tanaka_silver_buy": 327.03,
       "nihon_silver_buy": 335.17,
       "mitsubishi_silver_buy": 335.83,
-      "daikichi_sv1000": 328.0,
-      "nanboya_sv1000": 313.0
+      "daikichi_sv1000": 328,
+      "nanboya_sv1000": 313
     },
     "data_quality": {
       "has_rs": true,
@@ -3519,8 +3519,8 @@
     "updated_at_utc": "2026-07-13T12:42:37+00:00",
     "jpmi_ag_jpy_g": 347.28,
     "rs_jpy_g": 324.83,
-    "db_jpy_g": 316.0,
-    "mspi_b_jpy_g": 401.0,
+    "db_jpy_g": 316,
+    "mspi_b_jpy_g": 401,
     "comex_jpy_g": 304.29,
     "comex_usd_oz": 58.4695,
     "comex_usd_oz_source": "prices_json",
@@ -3530,8 +3530,8 @@
       "tanaka_silver_buy": 317.13,
       "nihon_silver_buy": 329.23,
       "mitsubishi_silver_buy": 328.13,
-      "daikichi_sv1000": 323.0,
-      "nanboya_sv1000": 309.0
+      "daikichi_sv1000": 323,
+      "nanboya_sv1000": 309
     },
     "data_quality": {
       "has_rs": true,
@@ -3550,7 +3550,7 @@
     "updated_at_utc": "2026-07-14T12:53:06+00:00",
     "jpmi_ag_jpy_g": 382.79,
     "rs_jpy_g": 321.86,
-    "db_jpy_g": 309.0,
+    "db_jpy_g": 309,
     "mspi_b_jpy_g": 517.5,
     "comex_jpy_g": 302.59,
     "comex_usd_oz": 58.0459,
@@ -3561,8 +3561,8 @@
       "tanaka_silver_buy": 319.33,
       "nihon_silver_buy": 320.98,
       "mitsubishi_silver_buy": 325.27,
-      "daikichi_sv1000": 317.0,
-      "nanboya_sv1000": 301.0
+      "daikichi_sv1000": 317,
+      "nanboya_sv1000": 301
     },
     "data_quality": {
       "has_rs": true,
@@ -3582,7 +3582,7 @@
     "jpmi_ag_jpy_g": 345.84,
     "rs_jpy_g": 325.01,
     "db_jpy_g": 315.5,
-    "mspi_b_jpy_g": 397.0,
+    "mspi_b_jpy_g": 397,
     "comex_jpy_g": 304.84,
     "comex_usd_oz": 58.3875,
     "comex_usd_oz_source": "prices_json",
@@ -3592,8 +3592,8 @@
       "tanaka_silver_buy": 317.46,
       "nihon_silver_buy": 328.46,
       "mitsubishi_silver_buy": 329.12,
-      "daikichi_sv1000": 322.0,
-      "nanboya_sv1000": 309.0
+      "daikichi_sv1000": 322,
+      "nanboya_sv1000": 309
     },
     "data_quality": {
       "has_rs": true,
@@ -3613,7 +3613,7 @@
     "jpmi_ag_jpy_g": 370.61,
     "rs_jpy_g": 316.32,
     "db_jpy_g": 310.5,
-    "mspi_b_jpy_g": 485.0,
+    "mspi_b_jpy_g": 485,
     "comex_jpy_g": 292.96,
     "comex_usd_oz": 56.1125,
     "comex_usd_oz_source": "prices_json",
@@ -3623,8 +3623,8 @@
       "tanaka_silver_buy": 309.87,
       "nihon_silver_buy": 316.36,
       "mitsubishi_silver_buy": 322.74,
-      "daikichi_sv1000": 317.0,
-      "nanboya_sv1000": 304.0
+      "daikichi_sv1000": 317,
+      "nanboya_sv1000": 304
     },
     "data_quality": {
       "has_rs": true,
@@ -3644,7 +3644,7 @@
     "jpmi_ag_jpy_g": 366.67,
     "rs_jpy_g": 307.52,
     "db_jpy_g": 299.5,
-    "mspi_b_jpy_g": 493.0,
+    "mspi_b_jpy_g": 493,
     "comex_jpy_g": 289.14,
     "comex_usd_oz": 55.4446,
     "comex_usd_oz_source": "prices_json",
@@ -3654,8 +3654,8 @@
       "tanaka_silver_buy": 303.16,
       "nihon_silver_buy": 309.43,
       "mitsubishi_silver_buy": 309.98,
-      "daikichi_sv1000": 306.0,
-      "nanboya_sv1000": 293.0
+      "daikichi_sv1000": 306,
+      "nanboya_sv1000": 293
     },
     "data_quality": {
       "has_rs": true,
@@ -3675,7 +3675,7 @@
     "jpmi_ag_jpy_g": 366.67,
     "rs_jpy_g": 307.52,
     "db_jpy_g": 299.5,
-    "mspi_b_jpy_g": 493.0,
+    "mspi_b_jpy_g": 493,
     "comex_jpy_g": 296.39,
     "comex_usd_oz": 56.7831,
     "comex_usd_oz_source": "prices_json",
@@ -3685,8 +3685,8 @@
       "tanaka_silver_buy": 303.16,
       "nihon_silver_buy": 309.43,
       "mitsubishi_silver_buy": 309.98,
-      "daikichi_sv1000": 306.0,
-      "nanboya_sv1000": 293.0
+      "daikichi_sv1000": 306,
+      "nanboya_sv1000": 293
     },
     "data_quality": {
       "has_rs": true,
@@ -3708,7 +3708,7 @@
     "db_jpy_g": 307.5,
     "mspi_b_jpy_g": 455.5,
     "comex_jpy_g": 308.02,
-    "comex_usd_oz": 59.0,
+    "comex_usd_oz": 59,
     "comex_usd_oz_source": "prices_json",
     "usd_jpy": 162.38,
     "premium_pct": 17.56,
@@ -3716,8 +3716,8 @@
       "tanaka_silver_buy": 323.51,
       "nihon_silver_buy": 317.02,
       "mitsubishi_silver_buy": 329.34,
-      "daikichi_sv1000": 318.0,
-      "nanboya_sv1000": 297.0
+      "daikichi_sv1000": 318,
+      "nanboya_sv1000": 297
     },
     "data_quality": {
       "has_rs": true,
@@ -3737,7 +3737,7 @@
     "jpmi_ag_jpy_g": 345.46,
     "rs_jpy_g": 330.88,
     "db_jpy_g": 320.5,
-    "mspi_b_jpy_g": 385.0,
+    "mspi_b_jpy_g": 385,
     "comex_jpy_g": 311.11,
     "comex_usd_oz": 59.4612,
     "comex_usd_oz_source": "prices_json",
@@ -3747,8 +3747,8 @@
       "tanaka_silver_buy": 324.94,
       "nihon_silver_buy": 331.54,
       "mitsubishi_silver_buy": 336.16,
-      "daikichi_sv1000": 329.0,
-      "nanboya_sv1000": 312.0
+      "daikichi_sv1000": 329,
+      "nanboya_sv1000": 312
     },
     "data_quality": {
       "has_rs": true,
@@ -3778,8 +3778,8 @@
       "tanaka_silver_buy": 319.22,
       "nihon_silver_buy": 336.05,
       "mitsubishi_silver_buy": 339.02,
-      "daikichi_sv1000": 328.0,
-      "nanboya_sv1000": 315.0
+      "daikichi_sv1000": 328,
+      "nanboya_sv1000": 315
     },
     "data_quality": {
       "has_rs": true,
@@ -3798,8 +3798,8 @@
     "updated_at_utc": "2026-07-24T14:13:01+00:00",
     "jpmi_ag_jpy_g": 393.75,
     "rs_jpy_g": 323.25,
-    "db_jpy_g": 312.0,
-    "mspi_b_jpy_g": 546.0,
+    "db_jpy_g": 312,
+    "mspi_b_jpy_g": 546,
     "comex_jpy_g": 306.01,
     "comex_usd_oz": 58.2246,
     "comex_usd_oz_source": "prices_json",
@@ -3809,8 +3809,8 @@
       "tanaka_silver_buy": 320.32,
       "nihon_silver_buy": 325.27,
       "mitsubishi_silver_buy": 324.17,
-      "daikichi_sv1000": 319.0,
-      "nanboya_sv1000": 305.0
+      "daikichi_sv1000": 319,
+      "nanboya_sv1000": 305
     },
     "data_quality": {
       "has_rs": true,
@@ -3829,8 +3829,8 @@
     "updated_at_utc": "2026-07-27T13:22:29+00:00",
     "jpmi_ag_jpy_g": 377.21,
     "rs_jpy_g": 334.62,
-    "db_jpy_g": 322.0,
-    "mspi_b_jpy_g": 475.0,
+    "db_jpy_g": 322,
+    "mspi_b_jpy_g": 475,
     "comex_jpy_g": 312.65,
     "comex_usd_oz": 59.3613,
     "comex_usd_oz_source": "prices_json",
@@ -3840,8 +3840,8 @@
       "tanaka_silver_buy": 328.57,
       "nihon_silver_buy": 336.82,
       "mitsubishi_silver_buy": 338.47,
-      "daikichi_sv1000": 329.0,
-      "nanboya_sv1000": 315.0
+      "daikichi_sv1000": 329,
+      "nanboya_sv1000": 315
     },
     "data_quality": {
       "has_rs": true,
@@ -3861,7 +3861,7 @@
     "jpmi_ag_jpy_g": 373.74,
     "rs_jpy_g": 321.71,
     "db_jpy_g": 311.5,
-    "mspi_b_jpy_g": 488.0,
+    "mspi_b_jpy_g": 488,
     "comex_jpy_g": 301.16,
     "comex_usd_oz": 57.2415,
     "comex_usd_oz_source": "prices_json",
@@ -3871,8 +3871,8 @@
       "tanaka_silver_buy": 316.25,
       "nihon_silver_buy": 327.8,
       "mitsubishi_silver_buy": 321.09,
-      "daikichi_sv1000": 318.0,
-      "nanboya_sv1000": 305.0
+      "daikichi_sv1000": 318,
+      "nanboya_sv1000": 305
     },
     "data_quality": {
       "has_rs": true,
@@ -3891,8 +3891,8 @@
     "updated_at_utc": "2026-07-29T14:57:53+00:00",
     "jpmi_ag_jpy_g": 347.05,
     "rs_jpy_g": 322.15,
-    "db_jpy_g": 307.0,
-    "mspi_b_jpy_g": 412.0,
+    "db_jpy_g": 307,
+    "mspi_b_jpy_g": 412,
     "comex_jpy_g": 300.65,
     "comex_usd_oz": 57.132,
     "comex_usd_oz_source": "prices_json",
@@ -3902,8 +3902,8 @@
       "tanaka_silver_buy": 320.32,
       "nihon_silver_buy": 323.07,
       "mitsubishi_silver_buy": 323.07,
-      "daikichi_sv1000": 313.0,
-      "nanboya_sv1000": 301.0
+      "daikichi_sv1000": 313,
+      "nanboya_sv1000": 301
     },
     "data_quality": {
       "has_rs": true,
@@ -3923,7 +3923,7 @@
     "jpmi_ag_jpy_g": 332.44,
     "rs_jpy_g": 318.82,
     "db_jpy_g": 308.5,
-    "mspi_b_jpy_g": 370.0,
+    "mspi_b_jpy_g": 370,
     "comex_jpy_g": 305.48,
     "comex_usd_oz": 58.0487,
     "comex_usd_oz_source": "prices_json",
@@ -3933,8 +3933,8 @@
       "tanaka_silver_buy": 314.6,
       "nihon_silver_buy": 319.88,
       "mitsubishi_silver_buy": 321.97,
-      "daikichi_sv1000": 316.0,
-      "nanboya_sv1000": 301.0
+      "daikichi_sv1000": 316,
+      "nanboya_sv1000": 301
     },
     "data_quality": {
       "has_rs": true,
@@ -3953,8 +3953,8 @@
     "updated_at_utc": "2026-07-31T14:40:26+00:00",
     "jpmi_ag_jpy_g": 338.94,
     "rs_jpy_g": 321.82,
-    "db_jpy_g": 309.0,
-    "mspi_b_jpy_g": 386.0,
+    "db_jpy_g": 309,
+    "mspi_b_jpy_g": 386,
     "comex_jpy_g": 302.92,
     "comex_usd_oz": 57.8235,
     "comex_usd_oz_source": "prices_json",
@@ -3964,8 +3964,8 @@
       "tanaka_silver_buy": 314.49,
       "nihon_silver_buy": 325.6,
       "mitsubishi_silver_buy": 325.38,
-      "daikichi_sv1000": 315.0,
-      "nanboya_sv1000": 303.0
+      "daikichi_sv1000": 315,
+      "nanboya_sv1000": 303
     },
     "data_quality": {
       "has_rs": true,
@@ -3984,8 +3984,8 @@
     "updated_at_utc": "2026-08-03T13:20:21+00:00",
     "jpmi_ag_jpy_g": 359.03,
     "rs_jpy_g": 310.09,
-    "db_jpy_g": 301.0,
-    "mspi_b_jpy_g": 466.0,
+    "db_jpy_g": 301,
+    "mspi_b_jpy_g": 466,
     "comex_jpy_g": 298.61,
     "comex_usd_oz": 57.9625,
     "comex_usd_oz_source": "prices_json",
@@ -3995,8 +3995,8 @@
       "tanaka_silver_buy": 305.69,
       "nihon_silver_buy": 310.53,
       "mitsubishi_silver_buy": 314.05,
-      "daikichi_sv1000": 309.0,
-      "nanboya_sv1000": 293.0
+      "daikichi_sv1000": 309,
+      "nanboya_sv1000": 293
     },
     "data_quality": {
       "has_rs": true,
@@ -4015,8 +4015,8 @@
     "updated_at_utc": "2026-08-04T12:18:47+00:00",
     "jpmi_ag_jpy_g": 334.49,
     "rs_jpy_g": 315.48,
-    "db_jpy_g": 306.0,
-    "mspi_b_jpy_g": 382.0,
+    "db_jpy_g": 306,
+    "mspi_b_jpy_g": 382,
     "comex_jpy_g": 298.16,
     "comex_usd_oz": 59.19,
     "comex_usd_oz_source": "prices_json",
@@ -4026,8 +4026,8 @@
       "tanaka_silver_buy": 312.84,
       "nihon_silver_buy": 315.7,
       "mitsubishi_silver_buy": 317.9,
-      "daikichi_sv1000": 314.0,
-      "nanboya_sv1000": 298.0
+      "daikichi_sv1000": 314,
+      "nanboya_sv1000": 298
     },
     "data_quality": {
       "has_rs": true,
@@ -4047,7 +4047,7 @@
     "jpmi_ag_jpy_g": 364.02,
     "rs_jpy_g": 328.57,
     "db_jpy_g": 313.5,
-    "mspi_b_jpy_g": 450.0,
+    "mspi_b_jpy_g": 450,
     "comex_jpy_g": 316.73,
     "comex_usd_oz": 62.5134,
     "comex_usd_oz_source": "prices_json",
@@ -4057,8 +4057,8 @@
       "tanaka_silver_buy": 327.8,
       "nihon_silver_buy": 323.62,
       "mitsubishi_silver_buy": 334.29,
-      "daikichi_sv1000": 322.0,
-      "nanboya_sv1000": 305.0
+      "daikichi_sv1000": 322,
+      "nanboya_sv1000": 305
     },
     "data_quality": {
       "has_rs": true,
@@ -4078,7 +4078,7 @@
     "jpmi_ag_jpy_g": 367.95,
     "rs_jpy_g": 335.35,
     "db_jpy_g": 318.5,
-    "mspi_b_jpy_g": 450.0,
+    "mspi_b_jpy_g": 450,
     "comex_jpy_g": 313.11,
     "comex_usd_oz": 61.7991,
     "comex_usd_oz_source": "prices_json",
@@ -4088,8 +4088,8 @@
       "tanaka_silver_buy": 328.57,
       "nihon_silver_buy": 337.81,
       "mitsubishi_silver_buy": 339.68,
-      "daikichi_sv1000": 332.0,
-      "nanboya_sv1000": 305.0
+      "daikichi_sv1000": 332,
+      "nanboya_sv1000": 305
     },
     "data_quality": {
       "has_rs": true,
@@ -4108,8 +4108,8 @@
     "updated_at_utc": "2026-08-07T13:39:10+00:00",
     "jpmi_ag_jpy_g": 360.59,
     "rs_jpy_g": 338.76,
-    "db_jpy_g": 325.0,
-    "mspi_b_jpy_g": 418.0,
+    "db_jpy_g": 325,
+    "mspi_b_jpy_g": 418,
     "comex_jpy_g": 325.3,
     "comex_usd_oz": 64.1064,
     "comex_usd_oz_source": "prices_json",
@@ -4118,9 +4118,9 @@
     "components": {
       "tanaka_silver_buy": 340.78,
       "nihon_silver_buy": 334.51,
-      "mitsubishi_silver_buy": 341.0,
-      "daikichi_sv1000": 333.0,
-      "nanboya_sv1000": 317.0
+      "mitsubishi_silver_buy": 341,
+      "daikichi_sv1000": 333,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4139,7 +4139,7 @@
     "updated_at_utc": "2026-08-10T14:05:59+00:00",
     "jpmi_ag_jpy_g": 363.03,
     "rs_jpy_g": 345.77,
-    "db_jpy_g": 329.0,
+    "db_jpy_g": 329,
     "mspi_b_jpy_g": 414.33,
     "comex_jpy_g": 325.79,
     "comex_usd_oz": 63.9956,
@@ -4150,8 +4150,8 @@
       "tanaka_silver_buy": 344.41,
       "nihon_silver_buy": 345.95,
       "mitsubishi_silver_buy": 346.94,
-      "daikichi_sv1000": 341.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 341,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4170,7 +4170,7 @@
     "updated_at_utc": "2026-08-11T13:42:39+00:00",
     "jpmi_ag_jpy_g": 374.09,
     "rs_jpy_g": 345.77,
-    "db_jpy_g": 329.0,
+    "db_jpy_g": 329,
     "mspi_b_jpy_g": 447.5,
     "comex_jpy_g": 332.07,
     "comex_usd_oz": 65.1067,
@@ -4181,8 +4181,8 @@
       "tanaka_silver_buy": 344.41,
       "nihon_silver_buy": 345.95,
       "mitsubishi_silver_buy": 346.94,
-      "daikichi_sv1000": 341.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 341,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4201,8 +4201,8 @@
     "updated_at_utc": "2026-08-12T13:46:46+00:00",
     "jpmi_ag_jpy_g": 360.82,
     "rs_jpy_g": 353.47,
-    "db_jpy_g": 334.0,
-    "mspi_b_jpy_g": 395.0,
+    "db_jpy_g": 334,
+    "mspi_b_jpy_g": 395,
     "comex_jpy_g": 339.05,
     "comex_usd_oz": 66.2406,
     "comex_usd_oz_source": "prices_json",
@@ -4212,8 +4212,8 @@
       "tanaka_silver_buy": 355.74,
       "nihon_silver_buy": 345.95,
       "mitsubishi_silver_buy": 358.71,
-      "daikichi_sv1000": 351.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 351,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4243,8 +4243,8 @@
       "tanaka_silver_buy": 348.37,
       "nihon_silver_buy": 345.95,
       "mitsubishi_silver_buy": 361.24,
-      "daikichi_sv1000": 354.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 354,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4264,7 +4264,7 @@
     "jpmi_ag_jpy_g": 355.4,
     "rs_jpy_g": 349.69,
     "db_jpy_g": 331.5,
-    "mspi_b_jpy_g": 385.0,
+    "mspi_b_jpy_g": 385,
     "comex_jpy_g": 334.64,
     "comex_usd_oz": 65.3273,
     "comex_usd_oz_source": "prices_json",
@@ -4274,8 +4274,8 @@
       "tanaka_silver_buy": 347.16,
       "nihon_silver_buy": 345.95,
       "mitsubishi_silver_buy": 355.96,
-      "daikichi_sv1000": 346.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 346,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -4295,7 +4295,7 @@
     "jpmi_ag_jpy_g": 365.84,
     "rs_jpy_g": 357.02,
     "db_jpy_g": 345.5,
-    "mspi_b_jpy_g": 395.0,
+    "mspi_b_jpy_g": 395,
     "comex_jpy_g": 333.86,
     "comex_usd_oz": 65.3056,
     "comex_usd_oz_source": "prices_json",
@@ -4305,8 +4305,8 @@
       "tanaka_silver_buy": 353.87,
       "nihon_silver_buy": 358.05,
       "mitsubishi_silver_buy": 359.15,
-      "daikichi_sv1000": 353.0,
-      "nanboya_sv1000": 338.0
+      "daikichi_sv1000": 353,
+      "nanboya_sv1000": 338
     },
     "data_quality": {
       "has_rs": true,
@@ -4326,7 +4326,7 @@
     "jpmi_ag_jpy_g": 372.14,
     "rs_jpy_g": 358.93,
     "db_jpy_g": 351.5,
-    "mspi_b_jpy_g": 406.0,
+    "mspi_b_jpy_g": 406,
     "comex_jpy_g": 332.79,
     "comex_usd_oz": 65.0067,
     "comex_usd_oz_source": "prices_json",
@@ -4336,8 +4336,8 @@
       "tanaka_silver_buy": 351.56,
       "nihon_silver_buy": 364.32,
       "mitsubishi_silver_buy": 360.91,
-      "daikichi_sv1000": 359.0,
-      "nanboya_sv1000": 344.0
+      "daikichi_sv1000": 359,
+      "nanboya_sv1000": 344
     },
     "data_quality": {
       "has_rs": true,
@@ -4367,8 +4367,8 @@
       "tanaka_silver_buy": 338.25,
       "nihon_silver_buy": 346.39,
       "mitsubishi_silver_buy": 346.61,
-      "daikichi_sv1000": 339.0,
-      "nanboya_sv1000": 324.0
+      "daikichi_sv1000": 339,
+      "nanboya_sv1000": 324
     },
     "data_quality": {
       "has_rs": true,
@@ -4398,8 +4398,8 @@
       "tanaka_silver_buy": 362.89,
       "nihon_silver_buy": 365.75,
       "mitsubishi_silver_buy": 367.29,
-      "daikichi_sv1000": 360.0,
-      "nanboya_sv1000": 345.0
+      "daikichi_sv1000": 360,
+      "nanboya_sv1000": 345
     },
     "data_quality": {
       "has_rs": true,
@@ -4419,7 +4419,7 @@
     "jpmi_ag_jpy_g": 377.07,
     "rs_jpy_g": 374.7,
     "db_jpy_g": 361.5,
-    "mspi_b_jpy_g": 395.0,
+    "mspi_b_jpy_g": 395,
     "comex_jpy_g": 354.67,
     "comex_usd_oz": 69.4861,
     "comex_usd_oz_source": "prices_json",
@@ -4429,8 +4429,8 @@
       "tanaka_silver_buy": 376.97,
       "nihon_silver_buy": 373.23,
       "mitsubishi_silver_buy": 373.89,
-      "daikichi_sv1000": 372.0,
-      "nanboya_sv1000": 351.0
+      "daikichi_sv1000": 372,
+      "nanboya_sv1000": 351
     },
     "data_quality": {
       "has_rs": true,
@@ -4449,7 +4449,7 @@
     "updated_at_utc": "2026-08-24T13:12:49+00:00",
     "jpmi_ag_jpy_g": 371.82,
     "rs_jpy_g": 376.97,
-    "db_jpy_g": 363.0,
+    "db_jpy_g": 363,
     "mspi_b_jpy_g": 375.5,
     "comex_jpy_g": 353.29,
     "comex_usd_oz": 69.241,
@@ -4460,8 +4460,8 @@
       "tanaka_silver_buy": 372.13,
       "nihon_silver_buy": 377.19,
       "mitsubishi_silver_buy": 381.59,
-      "daikichi_sv1000": 371.0,
-      "nanboya_sv1000": 355.0
+      "daikichi_sv1000": 371,
+      "nanboya_sv1000": 355
     },
     "data_quality": {
       "has_rs": true,
@@ -4480,7 +4480,7 @@
     "updated_at_utc": "2026-08-25T13:11:31+00:00",
     "jpmi_ag_jpy_g": 389.38,
     "rs_jpy_g": 371.8,
-    "db_jpy_g": 367.0,
+    "db_jpy_g": 367,
     "mspi_b_jpy_g": 429.33,
     "comex_jpy_g": 348.23,
     "comex_usd_oz": 68.0688,
@@ -4491,8 +4491,8 @@
       "tanaka_silver_buy": 362.45,
       "nihon_silver_buy": 376.53,
       "mitsubishi_silver_buy": 376.42,
-      "daikichi_sv1000": 374.0,
-      "nanboya_sv1000": 360.0
+      "daikichi_sv1000": 374,
+      "nanboya_sv1000": 360
     },
     "data_quality": {
       "has_rs": true,
@@ -4522,8 +4522,8 @@
       "tanaka_silver_buy": 370.26,
       "nihon_silver_buy": 376.2,
       "mitsubishi_silver_buy": 377.74,
-      "daikichi_sv1000": 371.0,
-      "nanboya_sv1000": 354.0
+      "daikichi_sv1000": 371,
+      "nanboya_sv1000": 354
     },
     "data_quality": {
       "has_rs": true,
@@ -4553,8 +4553,8 @@
       "tanaka_silver_buy": 366.63,
       "nihon_silver_buy": 376.2,
       "mitsubishi_silver_buy": 383.13,
-      "daikichi_sv1000": 371.0,
-      "nanboya_sv1000": 356.0
+      "daikichi_sv1000": 371,
+      "nanboya_sv1000": 356
     },
     "data_quality": {
       "has_rs": true,
@@ -4573,7 +4573,7 @@
     "updated_at_utc": "2026-08-28T11:21:15+00:00",
     "jpmi_ag_jpy_g": 392.25,
     "rs_jpy_g": 381.41,
-    "db_jpy_g": 366.0,
+    "db_jpy_g": 366,
     "mspi_b_jpy_g": 429.33,
     "comex_jpy_g": 354.79,
     "comex_usd_oz": 69.234,
@@ -4584,8 +4584,8 @@
       "tanaka_silver_buy": 382.36,
       "nihon_silver_buy": 380.49,
       "mitsubishi_silver_buy": 381.37,
-      "daikichi_sv1000": 373.0,
-      "nanboya_sv1000": 359.0
+      "daikichi_sv1000": 373,
+      "nanboya_sv1000": 359
     },
     "data_quality": {
       "has_rs": true,
@@ -4605,7 +4605,7 @@
     "jpmi_ag_jpy_g": 379.45,
     "rs_jpy_g": 363.84,
     "db_jpy_g": 360.5,
-    "mspi_b_jpy_g": 414.0,
+    "mspi_b_jpy_g": 414,
     "comex_jpy_g": 344.85,
     "comex_usd_oz": 67.1718,
     "comex_usd_oz_source": "prices_json",
@@ -4615,8 +4615,8 @@
       "tanaka_silver_buy": 361.9,
       "nihon_silver_buy": 364.65,
       "mitsubishi_silver_buy": 364.98,
-      "daikichi_sv1000": 362.0,
-      "nanboya_sv1000": 359.0
+      "daikichi_sv1000": 362,
+      "nanboya_sv1000": 359
     },
     "data_quality": {
       "has_rs": true,
@@ -4636,7 +4636,7 @@
     "jpmi_ag_jpy_g": 371.69,
     "rs_jpy_g": 365.57,
     "db_jpy_g": 354.5,
-    "mspi_b_jpy_g": 395.0,
+    "mspi_b_jpy_g": 395,
     "comex_jpy_g": 333.49,
     "comex_usd_oz": 64.9394,
     "comex_usd_oz_source": "prices_json",
@@ -4646,8 +4646,8 @@
       "tanaka_silver_buy": 358.38,
       "nihon_silver_buy": 367.84,
       "mitsubishi_silver_buy": 370.48,
-      "daikichi_sv1000": 362.0,
-      "nanboya_sv1000": 347.0
+      "daikichi_sv1000": 362,
+      "nanboya_sv1000": 347
     },
     "data_quality": {
       "has_rs": true,
@@ -4666,8 +4666,8 @@
     "updated_at_utc": "2026-09-02T14:29:28+00:00",
     "jpmi_ag_jpy_g": 365.48,
     "rs_jpy_g": 352.44,
-    "db_jpy_g": 343.0,
-    "mspi_b_jpy_g": 401.0,
+    "db_jpy_g": 343,
+    "mspi_b_jpy_g": 401,
     "comex_jpy_g": 327.91,
     "comex_usd_oz": 63.6819,
     "comex_usd_oz_source": "prices_json",
@@ -4677,8 +4677,8 @@
       "tanaka_silver_buy": 344.85,
       "nihon_silver_buy": 354.2,
       "mitsubishi_silver_buy": 358.27,
-      "daikichi_sv1000": 350.0,
-      "nanboya_sv1000": 336.0
+      "daikichi_sv1000": 350,
+      "nanboya_sv1000": 336
     },
     "data_quality": {
       "has_rs": true,
@@ -4697,8 +4697,8 @@
     "updated_at_utc": "2026-09-03T14:34:36+00:00",
     "jpmi_ag_jpy_g": 380.75,
     "rs_jpy_g": 355.26,
-    "db_jpy_g": 343.0,
-    "mspi_b_jpy_g": 444.0,
+    "db_jpy_g": 343,
+    "mspi_b_jpy_g": 444,
     "comex_jpy_g": 336.73,
     "comex_usd_oz": 65.6231,
     "comex_usd_oz_source": "prices_json",
@@ -4708,8 +4708,8 @@
       "tanaka_silver_buy": 350.46,
       "nihon_silver_buy": 357.28,
       "mitsubishi_silver_buy": 358.05,
-      "daikichi_sv1000": 350.0,
-      "nanboya_sv1000": 336.0
+      "daikichi_sv1000": 350,
+      "nanboya_sv1000": 336
     },
     "data_quality": {
       "has_rs": true,
@@ -4728,8 +4728,8 @@
     "updated_at_utc": "2026-09-04T14:21:47+00:00",
     "jpmi_ag_jpy_g": 374.39,
     "rs_jpy_g": 360.18,
-    "db_jpy_g": 345.0,
-    "mspi_b_jpy_g": 418.0,
+    "db_jpy_g": 345,
+    "mspi_b_jpy_g": 418,
     "comex_jpy_g": 331.03,
     "comex_usd_oz": 65.8956,
     "comex_usd_oz_source": "prices_json",
@@ -4739,8 +4739,8 @@
       "tanaka_silver_buy": 359.15,
       "nihon_silver_buy": 359.7,
       "mitsubishi_silver_buy": 361.68,
-      "daikichi_sv1000": 352.0,
-      "nanboya_sv1000": 338.0
+      "daikichi_sv1000": 352,
+      "nanboya_sv1000": 338
     },
     "data_quality": {
       "has_rs": true,
@@ -4759,8 +4759,8 @@
     "updated_at_utc": "2026-09-07T10:15:22+00:00",
     "jpmi_ag_jpy_g": 379.47,
     "rs_jpy_g": 352.4,
-    "db_jpy_g": 342.0,
-    "mspi_b_jpy_g": 444.0,
+    "db_jpy_g": 342,
+    "mspi_b_jpy_g": 444,
     "comex_jpy_g": 330.64,
     "comex_usd_oz": 65.8179,
     "comex_usd_oz_source": "prices_json",
@@ -4770,8 +4770,8 @@
       "tanaka_silver_buy": 345.29,
       "nihon_silver_buy": 355.63,
       "mitsubishi_silver_buy": 356.29,
-      "daikichi_sv1000": 349.0,
-      "nanboya_sv1000": 335.0
+      "daikichi_sv1000": 349,
+      "nanboya_sv1000": 335
     },
     "data_quality": {
       "has_rs": true,
@@ -4790,8 +4790,8 @@
     "updated_at_utc": "2026-09-08T14:32:31+00:00",
     "jpmi_ag_jpy_g": 368.97,
     "rs_jpy_g": 349.91,
-    "db_jpy_g": 339.0,
-    "mspi_b_jpy_g": 418.0,
+    "db_jpy_g": 339,
+    "mspi_b_jpy_g": 418,
     "comex_jpy_g": 328.2,
     "comex_usd_oz": 65.9651,
     "comex_usd_oz_source": "prices_json",
@@ -4801,8 +4801,8 @@
       "tanaka_silver_buy": 342.98,
       "nihon_silver_buy": 352.22,
       "mitsubishi_silver_buy": 354.53,
-      "daikichi_sv1000": 347.0,
-      "nanboya_sv1000": 331.0
+      "daikichi_sv1000": 347,
+      "nanboya_sv1000": 331
     },
     "data_quality": {
       "has_rs": true,
@@ -4821,8 +4821,8 @@
     "updated_at_utc": "2026-09-09T14:36:06+00:00",
     "jpmi_ag_jpy_g": 362.64,
     "rs_jpy_g": 347.93,
-    "db_jpy_g": 335.0,
-    "mspi_b_jpy_g": 405.0,
+    "db_jpy_g": 335,
+    "mspi_b_jpy_g": 405,
     "comex_jpy_g": 335.7,
     "comex_usd_oz": 67.669,
     "comex_usd_oz_source": "prices_json",
@@ -4832,8 +4832,8 @@
       "tanaka_silver_buy": 346.17,
       "nihon_silver_buy": 348.26,
       "mitsubishi_silver_buy": 349.36,
-      "daikichi_sv1000": 343.0,
-      "nanboya_sv1000": 327.0
+      "daikichi_sv1000": 343,
+      "nanboya_sv1000": 327
     },
     "data_quality": {
       "has_rs": true,
@@ -4852,8 +4852,8 @@
     "updated_at_utc": "2026-09-10T14:26:15+00:00",
     "jpmi_ag_jpy_g": 382.31,
     "rs_jpy_g": 353.94,
-    "db_jpy_g": 343.0,
-    "mspi_b_jpy_g": 450.0,
+    "db_jpy_g": 343,
+    "mspi_b_jpy_g": 450,
     "comex_jpy_g": 318.83,
     "comex_usd_oz": 64.7003,
     "comex_usd_oz_source": "prices_json",
@@ -4863,8 +4863,8 @@
       "tanaka_silver_buy": 348.15,
       "nihon_silver_buy": 356.51,
       "mitsubishi_silver_buy": 357.17,
-      "daikichi_sv1000": 350.0,
-      "nanboya_sv1000": 336.0
+      "daikichi_sv1000": 350,
+      "nanboya_sv1000": 336
     },
     "data_quality": {
       "has_rs": true,
@@ -4883,7 +4883,7 @@
     "updated_at_utc": "2026-09-11T14:26:09+00:00",
     "jpmi_ag_jpy_g": 351.51,
     "rs_jpy_g": 337.04,
-    "db_jpy_g": 327.0,
+    "db_jpy_g": 327,
     "mspi_b_jpy_g": 390.5,
     "comex_jpy_g": 321.88,
     "comex_usd_oz": 64.9339,
@@ -4894,8 +4894,8 @@
       "tanaka_silver_buy": 332.53,
       "nihon_silver_buy": 338.25,
       "mitsubishi_silver_buy": 340.34,
-      "daikichi_sv1000": 334.0,
-      "nanboya_sv1000": 320.0
+      "daikichi_sv1000": 334,
+      "nanboya_sv1000": 320
     },
     "data_quality": {
       "has_rs": true,
@@ -4915,7 +4915,7 @@
     "jpmi_ag_jpy_g": 360.63,
     "rs_jpy_g": 336.38,
     "db_jpy_g": 327.5,
-    "mspi_b_jpy_g": 418.0,
+    "mspi_b_jpy_g": 418,
     "comex_jpy_g": 314.83,
     "comex_usd_oz": 63.5696,
     "comex_usd_oz_source": "prices_json",
@@ -4925,8 +4925,8 @@
       "tanaka_silver_buy": 330.44,
       "nihon_silver_buy": 338.14,
       "mitsubishi_silver_buy": 340.56,
-      "daikichi_sv1000": 334.0,
-      "nanboya_sv1000": 321.0
+      "daikichi_sv1000": 334,
+      "nanboya_sv1000": 321
     },
     "data_quality": {
       "has_rs": true,
@@ -4946,7 +4946,7 @@
     "jpmi_ag_jpy_g": 353.04,
     "rs_jpy_g": 334.62,
     "db_jpy_g": 322.5,
-    "mspi_b_jpy_g": 402.0,
+    "mspi_b_jpy_g": 402,
     "comex_jpy_g": 314.2,
     "comex_usd_oz": 63.2336,
     "comex_usd_oz_source": "prices_json",
@@ -4956,8 +4956,8 @@
       "tanaka_silver_buy": 328.24,
       "nihon_silver_buy": 335.5,
       "mitsubishi_silver_buy": 340.12,
-      "daikichi_sv1000": 329.0,
-      "nanboya_sv1000": 316.0
+      "daikichi_sv1000": 329,
+      "nanboya_sv1000": 316
     },
     "data_quality": {
       "has_rs": true,
@@ -4976,8 +4976,8 @@
     "updated_at_utc": "2026-09-16T14:58:38+00:00",
     "jpmi_ag_jpy_g": 346.4,
     "rs_jpy_g": 340.19,
-    "db_jpy_g": 330.0,
-    "mspi_b_jpy_g": 369.0,
+    "db_jpy_g": 330,
+    "mspi_b_jpy_g": 369,
     "comex_jpy_g": 321.51,
     "comex_usd_oz": 64.495,
     "comex_usd_oz_source": "prices_json",
@@ -4987,8 +4987,8 @@
       "tanaka_silver_buy": 333.85,
       "nihon_silver_buy": 340.45,
       "mitsubishi_silver_buy": 346.28,
-      "daikichi_sv1000": 339.0,
-      "nanboya_sv1000": 321.0
+      "daikichi_sv1000": 339,
+      "nanboya_sv1000": 321
     },
     "data_quality": {
       "has_rs": true,
@@ -5007,7 +5007,7 @@
     "updated_at_utc": "2026-09-17T14:09:39+00:00",
     "jpmi_ag_jpy_g": 358.65,
     "rs_jpy_g": 340.45,
-    "db_jpy_g": 331.0,
+    "db_jpy_g": 331,
     "mspi_b_jpy_g": 404.5,
     "comex_jpy_g": 330.45,
     "comex_usd_oz": 66.0164,
@@ -5018,8 +5018,8 @@
       "tanaka_silver_buy": 338.36,
       "nihon_silver_buy": 340.78,
       "mitsubishi_silver_buy": 342.21,
-      "daikichi_sv1000": 339.0,
-      "nanboya_sv1000": 323.0
+      "daikichi_sv1000": 339,
+      "nanboya_sv1000": 323
     },
     "data_quality": {
       "has_rs": true,
@@ -5038,8 +5038,8 @@
     "updated_at_utc": "2026-09-18T14:31:06+00:00",
     "jpmi_ag_jpy_g": 369.82,
     "rs_jpy_g": 357.46,
-    "db_jpy_g": 342.0,
-    "mspi_b_jpy_g": 410.0,
+    "db_jpy_g": 342,
+    "mspi_b_jpy_g": 410,
     "comex_jpy_g": 334.97,
     "comex_usd_oz": 66.9203,
     "comex_usd_oz_source": "prices_json",
@@ -5049,8 +5049,8 @@
       "tanaka_silver_buy": 362.45,
       "nihon_silver_buy": 353.65,
       "mitsubishi_silver_buy": 356.29,
-      "daikichi_sv1000": 351.0,
-      "nanboya_sv1000": 333.0
+      "daikichi_sv1000": 351,
+      "nanboya_sv1000": 333
     },
     "data_quality": {
       "has_rs": true,
@@ -5069,9 +5069,9 @@
     "updated_at_utc": "2026-09-21T10:41:39+00:00",
     "jpmi_ag_jpy_g": 353.49,
     "rs_jpy_g": 357.46,
-    "db_jpy_g": 342.0,
-    "mspi_b_jpy_g": 361.0,
-    "comex_jpy_g": 335.0,
+    "db_jpy_g": 342,
+    "mspi_b_jpy_g": 361,
+    "comex_jpy_g": 335,
     "comex_usd_oz": 65.9926,
     "comex_usd_oz_source": "prices_json",
     "usd_jpy": 157.89,
@@ -5080,8 +5080,8 @@
       "tanaka_silver_buy": 362.45,
       "nihon_silver_buy": 353.65,
       "mitsubishi_silver_buy": 356.29,
-      "daikichi_sv1000": 351.0,
-      "nanboya_sv1000": 333.0
+      "daikichi_sv1000": 351,
+      "nanboya_sv1000": 333
     },
     "data_quality": {
       "has_rs": true,
@@ -5100,7 +5100,7 @@
     "updated_at_utc": "2026-09-22T14:53:56+00:00",
     "jpmi_ag_jpy_g": 371.32,
     "rs_jpy_g": 357.46,
-    "db_jpy_g": 342.0,
+    "db_jpy_g": 342,
     "mspi_b_jpy_g": 414.5,
     "comex_jpy_g": 331.42,
     "comex_usd_oz": 65.5451,
@@ -5111,8 +5111,8 @@
       "tanaka_silver_buy": 362.45,
       "nihon_silver_buy": 353.65,
       "mitsubishi_silver_buy": 356.29,
-      "daikichi_sv1000": 351.0,
-      "nanboya_sv1000": 333.0
+      "daikichi_sv1000": 351,
+      "nanboya_sv1000": 333
     },
     "data_quality": {
       "has_rs": true,
@@ -5131,8 +5131,8 @@
     "updated_at_utc": "2026-09-23T14:44:24+00:00",
     "jpmi_ag_jpy_g": 349.49,
     "rs_jpy_g": 357.46,
-    "db_jpy_g": 342.0,
-    "mspi_b_jpy_g": 349.0,
+    "db_jpy_g": 342,
+    "mspi_b_jpy_g": 349,
     "comex_jpy_g": 328.02,
     "comex_usd_oz": 64.6064,
     "comex_usd_oz_source": "prices_json",
@@ -5142,8 +5142,8 @@
       "tanaka_silver_buy": 362.45,
       "nihon_silver_buy": 353.65,
       "mitsubishi_silver_buy": 356.29,
-      "daikichi_sv1000": 351.0,
-      "nanboya_sv1000": 333.0
+      "daikichi_sv1000": 351,
+      "nanboya_sv1000": 333
     },
     "data_quality": {
       "has_rs": true,
@@ -5162,7 +5162,7 @@
     "updated_at_utc": "2026-09-24T14:24:40+00:00",
     "jpmi_ag_jpy_g": 356.81,
     "rs_jpy_g": 347.93,
-    "db_jpy_g": 337.0,
+    "db_jpy_g": 337,
     "mspi_b_jpy_g": 385.5,
     "comex_jpy_g": 323.98,
     "comex_usd_oz": 63.4362,
@@ -5173,8 +5173,8 @@
       "tanaka_silver_buy": 343.09,
       "nihon_silver_buy": 350.24,
       "mitsubishi_silver_buy": 350.46,
-      "daikichi_sv1000": 344.0,
-      "nanboya_sv1000": 330.0
+      "daikichi_sv1000": 344,
+      "nanboya_sv1000": 330
     },
     "data_quality": {
       "has_rs": true,
@@ -5204,8 +5204,8 @@
       "tanaka_silver_buy": 340.23,
       "nihon_silver_buy": 347.71,
       "mitsubishi_silver_buy": 348.7,
-      "daikichi_sv1000": 340.0,
-      "nanboya_sv1000": 325.0
+      "daikichi_sv1000": 340,
+      "nanboya_sv1000": 325
     },
     "data_quality": {
       "has_rs": true,
@@ -5224,7 +5224,7 @@
     "updated_at_utc": "2026-09-28T13:50:34+00:00",
     "jpmi_ag_jpy_g": 349.79,
     "rs_jpy_g": 332.86,
-    "db_jpy_g": 330.0,
+    "db_jpy_g": 330,
     "mspi_b_jpy_g": 386.5,
     "comex_jpy_g": 309.07,
     "comex_usd_oz": 61.002,
@@ -5235,8 +5235,8 @@
       "tanaka_silver_buy": 323.07,
       "nihon_silver_buy": 338.25,
       "mitsubishi_silver_buy": 337.26,
-      "daikichi_sv1000": 337.0,
-      "nanboya_sv1000": 323.0
+      "daikichi_sv1000": 337,
+      "nanboya_sv1000": 323
     },
     "data_quality": {
       "has_rs": true,
@@ -5256,7 +5256,7 @@
     "jpmi_ag_jpy_g": 343.25,
     "rs_jpy_g": 328.24,
     "db_jpy_g": 316.5,
-    "mspi_b_jpy_g": 385.0,
+    "mspi_b_jpy_g": 385,
     "comex_jpy_g": 307.28,
     "comex_usd_oz": 60.9229,
     "comex_usd_oz_source": "prices_json",
@@ -5266,8 +5266,8 @@
       "tanaka_silver_buy": 324.5,
       "nihon_silver_buy": 330.11,
       "mitsubishi_silver_buy": 330.11,
-      "daikichi_sv1000": 323.0,
-      "nanboya_sv1000": 310.0
+      "daikichi_sv1000": 323,
+      "nanboya_sv1000": 310
     },
     "data_quality": {
       "has_rs": true,
@@ -5286,8 +5286,8 @@
     "updated_at_utc": "2026-09-30T12:31:37+00:00",
     "jpmi_ag_jpy_g": 343.2,
     "rs_jpy_g": 329.6,
-    "db_jpy_g": 321.0,
-    "mspi_b_jpy_g": 379.0,
+    "db_jpy_g": 321,
+    "mspi_b_jpy_g": 379,
     "comex_jpy_g": 309.89,
     "comex_usd_oz": 61.345,
     "comex_usd_oz_source": "prices_json",
@@ -5297,8 +5297,8 @@
       "tanaka_silver_buy": 323.29,
       "nihon_silver_buy": 332.31,
       "mitsubishi_silver_buy": 333.19,
-      "daikichi_sv1000": 328.0,
-      "nanboya_sv1000": 314.0
+      "daikichi_sv1000": 328,
+      "nanboya_sv1000": 314
     },
     "data_quality": {
       "has_rs": true,
@@ -5317,19 +5317,19 @@
     "updated_at_utc": "2026-10-01T13:09:43+00:00",
     "jpmi_ag_jpy_g": 335.34,
     "rs_jpy_g": 327.03,
-    "db_jpy_g": 319.0,
-    "mspi_b_jpy_g": 360.0,
+    "db_jpy_g": 319,
+    "mspi_b_jpy_g": 360,
     "comex_jpy_g": 305.03,
     "comex_usd_oz": 60.4305,
     "comex_usd_oz_source": "prices_json",
-    "usd_jpy": 157.0,
+    "usd_jpy": 157,
     "premium_pct": 9.94,
     "components": {
       "tanaka_silver_buy": 323.51,
       "nihon_silver_buy": 326.59,
       "mitsubishi_silver_buy": 330.99,
-      "daikichi_sv1000": 329.0,
-      "nanboya_sv1000": 309.0
+      "daikichi_sv1000": 329,
+      "nanboya_sv1000": 309
     },
     "data_quality": {
       "has_rs": true,
@@ -5346,7 +5346,7 @@
     "date": "2026-10-02",
     "observation_time_jst": "19:00",
     "updated_at_utc": "2026-10-02T12:31:02+00:00",
-    "jpmi_ag_jpy_g": 346.0,
+    "jpmi_ag_jpy_g": 346,
     "rs_jpy_g": 329.01,
     "db_jpy_g": 320.5,
     "mspi_b_jpy_g": 388.5,
@@ -5359,8 +5359,8 @@
       "tanaka_silver_buy": 324.61,
       "nihon_silver_buy": 330.44,
       "mitsubishi_silver_buy": 331.98,
-      "daikichi_sv1000": 328.0,
-      "nanboya_sv1000": 313.0
+      "daikichi_sv1000": 328,
+      "nanboya_sv1000": 313
     },
     "data_quality": {
       "has_rs": true,
@@ -5380,7 +5380,7 @@
     "jpmi_ag_jpy_g": 330.99,
     "rs_jpy_g": 330.48,
     "db_jpy_g": 320.5,
-    "mspi_b_jpy_g": 342.0,
+    "mspi_b_jpy_g": 342,
     "comex_jpy_g": 312.83,
     "comex_usd_oz": 61.712,
     "comex_usd_oz_source": "prices_json",
@@ -5390,8 +5390,8 @@
       "tanaka_silver_buy": 325.93,
       "nihon_silver_buy": 331.98,
       "mitsubishi_silver_buy": 333.52,
-      "daikichi_sv1000": 327.0,
-      "nanboya_sv1000": 314.0
+      "daikichi_sv1000": 327,
+      "nanboya_sv1000": 314
     },
     "data_quality": {
       "has_rs": true,
@@ -5410,8 +5410,8 @@
     "updated_at_utc": "2026-10-06T14:10:32+00:00",
     "jpmi_ag_jpy_g": 347.11,
     "rs_jpy_g": 329.34,
-    "db_jpy_g": 320.0,
-    "mspi_b_jpy_g": 392.0,
+    "db_jpy_g": 320,
+    "mspi_b_jpy_g": 392,
     "comex_jpy_g": 311.34,
     "comex_usd_oz": 61.2011,
     "comex_usd_oz_source": "prices_json",
@@ -5421,8 +5421,8 @@
       "tanaka_silver_buy": 323.18,
       "nihon_silver_buy": 331.54,
       "mitsubishi_silver_buy": 333.3,
-      "daikichi_sv1000": 327.0,
-      "nanboya_sv1000": 313.0
+      "daikichi_sv1000": 327,
+      "nanboya_sv1000": 313
     },
     "data_quality": {
       "has_rs": true,
@@ -5441,8 +5441,8 @@
     "updated_at_utc": "2026-10-07T13:19:34+00:00",
     "jpmi_ag_jpy_g": 325.71,
     "rs_jpy_g": 329.12,
-    "db_jpy_g": 324.0,
-    "mspi_b_jpy_g": 324.0,
+    "db_jpy_g": 324,
+    "mspi_b_jpy_g": 324,
     "comex_jpy_g": 307.09,
     "comex_usd_oz": 60.4179,
     "comex_usd_oz_source": "prices_json",
@@ -5452,8 +5452,8 @@
       "tanaka_silver_buy": 321.86,
       "nihon_silver_buy": 334.73,
       "mitsubishi_silver_buy": 330.77,
-      "daikichi_sv1000": 331.0,
-      "nanboya_sv1000": 317.0
+      "daikichi_sv1000": 331,
+      "nanboya_sv1000": 317
     },
     "data_quality": {
       "has_rs": true,
@@ -5473,7 +5473,7 @@
     "jpmi_ag_jpy_g": 346.17,
     "rs_jpy_g": 322.01,
     "db_jpy_g": 314.5,
-    "mspi_b_jpy_g": 402.0,
+    "mspi_b_jpy_g": 402,
     "comex_jpy_g": 299.89,
     "comex_usd_oz": 58.9507,
     "comex_usd_oz_source": "prices_json",
@@ -5483,8 +5483,8 @@
       "tanaka_silver_buy": 313.72,
       "nihon_silver_buy": 325.49,
       "mitsubishi_silver_buy": 326.81,
-      "daikichi_sv1000": 322.0,
-      "nanboya_sv1000": 307.0
+      "daikichi_sv1000": 322,
+      "nanboya_sv1000": 307
     },
     "data_quality": {
       "has_rs": true,
@@ -5504,7 +5504,7 @@
     "jpmi_ag_jpy_g": 348.1,
     "rs_jpy_g": 323.8,
     "db_jpy_g": 315.5,
-    "mspi_b_jpy_g": 405.0,
+    "mspi_b_jpy_g": 405,
     "comex_jpy_g": 308.27,
     "comex_usd_oz": 60.5775,
     "comex_usd_oz_source": "prices_json",
@@ -5514,8 +5514,8 @@
       "tanaka_silver_buy": 321.86,
       "nihon_silver_buy": 325.16,
       "mitsubishi_silver_buy": 324.39,
-      "daikichi_sv1000": 324.0,
-      "nanboya_sv1000": 307.0
+      "daikichi_sv1000": 324,
+      "nanboya_sv1000": 307
     },
     "data_quality": {
       "has_rs": true,
@@ -5545,8 +5545,8 @@
       "tanaka_silver_buy": 322.08,
       "nihon_silver_buy": 328.02,
       "mitsubishi_silver_buy": 329.78,
-      "daikichi_sv1000": 324.0,
-      "nanboya_sv1000": 309.0
+      "daikichi_sv1000": 324,
+      "nanboya_sv1000": 309
     },
     "data_quality": {
       "has_rs": true,
@@ -5565,8 +5565,8 @@
     "updated_at_utc": "2026-10-14T10:09:43+00:00",
     "jpmi_ag_jpy_g": 351.05,
     "rs_jpy_g": 320.14,
-    "db_jpy_g": 312.0,
-    "mspi_b_jpy_g": 421.0,
+    "db_jpy_g": 312,
+    "mspi_b_jpy_g": 421,
     "comex_jpy_g": 298.16,
     "comex_usd_oz": 58.6499,
     "comex_usd_oz_source": "prices_json",
@@ -5576,8 +5576,8 @@
       "tanaka_silver_buy": 313.28,
       "nihon_silver_buy": 322.74,
       "mitsubishi_silver_buy": 324.39,
-      "daikichi_sv1000": 319.0,
-      "nanboya_sv1000": 305.0
+      "daikichi_sv1000": 319,
+      "nanboya_sv1000": 305
     },
     "data_quality": {
       "has_rs": true,
@@ -5596,8 +5596,8 @@
     "updated_at_utc": "2026-10-15T13:40:44+00:00",
     "jpmi_ag_jpy_g": 324.72,
     "rs_jpy_g": 303.16,
-    "db_jpy_g": 294.0,
-    "mspi_b_jpy_g": 377.0,
+    "db_jpy_g": 294,
+    "mspi_b_jpy_g": 377,
     "comex_jpy_g": 289.66,
     "comex_usd_oz": 56.8606,
     "comex_usd_oz_source": "prices_json",
@@ -5607,8 +5607,8 @@
       "tanaka_silver_buy": 299.2,
       "nihon_silver_buy": 304.7,
       "mitsubishi_silver_buy": 305.58,
-      "daikichi_sv1000": 300.0,
-      "nanboya_sv1000": 288.0
+      "daikichi_sv1000": 300,
+      "nanboya_sv1000": 288
     },
     "data_quality": {
       "has_rs": true,
@@ -5627,8 +5627,8 @@
     "updated_at_utc": "2026-10-16T14:51:17+00:00",
     "jpmi_ag_jpy_g": 321.75,
     "rs_jpy_g": 310.24,
-    "db_jpy_g": 302.0,
-    "mspi_b_jpy_g": 353.0,
+    "db_jpy_g": 302,
+    "mspi_b_jpy_g": 353,
     "comex_jpy_g": 293.54,
     "comex_usd_oz": 57.7921,
     "comex_usd_oz_source": "prices_json",
@@ -5638,8 +5638,8 @@
       "tanaka_silver_buy": 305.69,
       "nihon_silver_buy": 311.74,
       "mitsubishi_silver_buy": 313.28,
-      "daikichi_sv1000": 309.0,
-      "nanboya_sv1000": 295.0
+      "daikichi_sv1000": 309,
+      "nanboya_sv1000": 295
     },
     "data_quality": {
       "has_rs": true,
@@ -5658,8 +5658,8 @@
     "updated_at_utc": "2026-10-19T10:44:08+00:00",
     "jpmi_ag_jpy_g": 362.25,
     "rs_jpy_g": 309.76,
-    "db_jpy_g": 302.0,
-    "mspi_b_jpy_g": 475.0,
+    "db_jpy_g": 302,
+    "mspi_b_jpy_g": 475,
     "comex_jpy_g": 292.7,
     "comex_usd_oz": 57.6133,
     "comex_usd_oz_source": "prices_json",
@@ -5669,8 +5669,8 @@
       "tanaka_silver_buy": 305.58,
       "nihon_silver_buy": 311.52,
       "mitsubishi_silver_buy": 312.18,
-      "daikichi_sv1000": 309.0,
-      "nanboya_sv1000": 295.0
+      "daikichi_sv1000": 309,
+      "nanboya_sv1000": 295
     },
     "data_quality": {
       "has_rs": true,
@@ -5690,7 +5690,7 @@
     "jpmi_ag_jpy_g": 331.89,
     "rs_jpy_g": 309.17,
     "db_jpy_g": 301.5,
-    "mspi_b_jpy_g": 385.0,
+    "mspi_b_jpy_g": 385,
     "comex_jpy_g": 292.72,
     "comex_usd_oz": 57.5375,
     "comex_usd_oz_source": "prices_json",
@@ -5700,8 +5700,8 @@
       "tanaka_silver_buy": 304.15,
       "nihon_silver_buy": 311.08,
       "mitsubishi_silver_buy": 312.29,
-      "daikichi_sv1000": 309.0,
-      "nanboya_sv1000": 294.0
+      "daikichi_sv1000": 309,
+      "nanboya_sv1000": 294
     },
     "data_quality": {
       "has_rs": true,
@@ -5720,7 +5720,7 @@
     "updated_at_utc": "2026-10-21T10:06:22+00:00",
     "jpmi_ag_jpy_g": 329.63,
     "rs_jpy_g": 312.4,
-    "db_jpy_g": 305.0,
+    "db_jpy_g": 305,
     "mspi_b_jpy_g": 371.5,
     "comex_jpy_g": 291.53,
     "comex_usd_oz": 57.3424,
@@ -5731,8 +5731,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 316.03,
       "mitsubishi_silver_buy": 316.91,
-      "daikichi_sv1000": 311.0,
-      "nanboya_sv1000": 299.0
+      "daikichi_sv1000": 311,
+      "nanboya_sv1000": 299
     },
     "data_quality": {
       "has_rs": true,
@@ -5751,8 +5751,8 @@
     "updated_at_utc": "2026-10-22T10:09:31+00:00",
     "jpmi_ag_jpy_g": 337.27,
     "rs_jpy_g": 305.8,
-    "db_jpy_g": 301.0,
-    "mspi_b_jpy_g": 405.0,
+    "db_jpy_g": 301,
+    "mspi_b_jpy_g": 405,
     "comex_jpy_g": 283.72,
     "comex_usd_oz": 55.8941,
     "comex_usd_oz_source": "prices_json",
@@ -5762,8 +5762,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 305.91,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 295.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 295
     },
     "data_quality": {
       "has_rs": true,
@@ -5793,8 +5793,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 293.7,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 278.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 278
     },
     "data_quality": {
       "has_rs": true,
@@ -5813,8 +5813,8 @@
     "updated_at_utc": "2026-10-26T11:04:36+00:00",
     "jpmi_ag_jpy_g": 307.11,
     "rs_jpy_g": 301.33,
-    "db_jpy_g": 291.0,
-    "mspi_b_jpy_g": 329.0,
+    "db_jpy_g": 291,
+    "mspi_b_jpy_g": 329,
     "comex_jpy_g": 272.42,
     "comex_usd_oz": 54.0379,
     "comex_usd_oz_source": "prices_json",
@@ -5824,8 +5824,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 292.49,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 275.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 275
     },
     "data_quality": {
       "has_rs": true,
@@ -5844,8 +5844,8 @@
     "updated_at_utc": "2026-10-27T10:31:17+00:00",
     "jpmi_ag_jpy_g": 318.13,
     "rs_jpy_g": 301.4,
-    "db_jpy_g": 292.0,
-    "mspi_b_jpy_g": 361.0,
+    "db_jpy_g": 292,
+    "mspi_b_jpy_g": 361,
     "comex_jpy_g": 269.92,
     "comex_usd_oz": 53.322,
     "comex_usd_oz_source": "prices_json",
@@ -5855,8 +5855,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 292.71,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 277.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 277
     },
     "data_quality": {
       "has_rs": true,
@@ -5875,8 +5875,8 @@
     "updated_at_utc": "2026-10-28T12:50:35+00:00",
     "jpmi_ag_jpy_g": 314.51,
     "rs_jpy_g": 302.54,
-    "db_jpy_g": 292.0,
-    "mspi_b_jpy_g": 349.0,
+    "db_jpy_g": 292,
+    "mspi_b_jpy_g": 349,
     "comex_jpy_g": 273.33,
     "comex_usd_oz": 53.8678,
     "comex_usd_oz_source": "prices_json",
@@ -5886,8 +5886,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 296.12,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 277.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 277
     },
     "data_quality": {
       "has_rs": true,
@@ -5906,7 +5906,7 @@
     "updated_at_utc": "2026-10-29T12:57:19+00:00",
     "jpmi_ag_jpy_g": 314.89,
     "rs_jpy_g": 301.18,
-    "db_jpy_g": 290.0,
+    "db_jpy_g": 290,
     "mspi_b_jpy_g": 353.5,
     "comex_jpy_g": 268.48,
     "comex_usd_oz": 52.8648,
@@ -5917,8 +5917,8 @@
       "tanaka_silver_buy": 304.26,
       "nihon_silver_buy": 292.05,
       "mitsubishi_silver_buy": 307.23,
-      "daikichi_sv1000": 307.0,
-      "nanboya_sv1000": 273.0
+      "daikichi_sv1000": 307,
+      "nanboya_sv1000": 273
     },
     "data_quality": {
       "has_rs": true,
@@ -5938,7 +5938,7 @@
     "jpmi_ag_jpy_g": 298.07,
     "rs_jpy_g": 277.71,
     "db_jpy_g": 269.5,
-    "mspi_b_jpy_g": 347.0,
+    "mspi_b_jpy_g": 347,
     "comex_jpy_g": 258.07,
     "comex_usd_oz": 50.7844,
     "comex_usd_oz_source": "prices_json",
@@ -5948,8 +5948,8 @@
       "tanaka_silver_buy": 268.84,
       "nihon_silver_buy": 281.6,
       "mitsubishi_silver_buy": 282.7,
-      "daikichi_sv1000": 275.0,
-      "nanboya_sv1000": 264.0
+      "daikichi_sv1000": 275,
+      "nanboya_sv1000": 264
     },
     "data_quality": {
       "has_rs": true,
@@ -5979,8 +5979,8 @@
       "tanaka_silver_buy": 264.11,
       "nihon_silver_buy": 271.26,
       "mitsubishi_silver_buy": 267.85,
-      "daikichi_sv1000": 269.0,
-      "nanboya_sv1000": 256.0
+      "daikichi_sv1000": 269,
+      "nanboya_sv1000": 256
     },
     "data_quality": {
       "has_rs": true,
@@ -6010,8 +6010,8 @@
       "tanaka_silver_buy": 264.11,
       "nihon_silver_buy": 271.26,
       "mitsubishi_silver_buy": 267.85,
-      "daikichi_sv1000": 269.0,
-      "nanboya_sv1000": 256.0
+      "daikichi_sv1000": 269,
+      "nanboya_sv1000": 256
     },
     "data_quality": {
       "has_rs": true,
@@ -6041,8 +6041,8 @@
       "tanaka_silver_buy": 272.91,
       "nihon_silver_buy": 270.27,
       "mitsubishi_silver_buy": 276.76,
-      "daikichi_sv1000": 267.0,
-      "nanboya_sv1000": 256.0
+      "daikichi_sv1000": 267,
+      "nanboya_sv1000": 256
     },
     "data_quality": {
       "has_rs": true,
@@ -6062,7 +6062,7 @@
     "jpmi_ag_jpy_g": 299.86,
     "rs_jpy_g": 283.07,
     "db_jpy_g": 277.5,
-    "mspi_b_jpy_g": 339.0,
+    "mspi_b_jpy_g": 339,
     "comex_jpy_g": 267.66,
     "comex_usd_oz": 52.6086,
     "comex_usd_oz_source": "prices_json",
@@ -6072,8 +6072,8 @@
       "tanaka_silver_buy": 278.08,
       "nihon_silver_buy": 285.01,
       "mitsubishi_silver_buy": 286.11,
-      "daikichi_sv1000": 285.0,
-      "nanboya_sv1000": 270.0
+      "daikichi_sv1000": 285,
+      "nanboya_sv1000": 270
     },
     "data_quality": {
       "has_rs": true,
@@ -6092,8 +6092,8 @@
     "updated_at_utc": "2026-11-06T14:59:58+00:00",
     "jpmi_ag_jpy_g": 299.52,
     "rs_jpy_g": 278.56,
-    "db_jpy_g": 273.0,
-    "mspi_b_jpy_g": 347.0,
+    "db_jpy_g": 273,
+    "mspi_b_jpy_g": 347,
     "comex_jpy_g": 263.37,
     "comex_usd_oz": 51.6964,
     "comex_usd_oz_source": "prices_json",
@@ -6103,8 +6103,8 @@
       "tanaka_silver_buy": 269.39,
       "nihon_silver_buy": 282.04,
       "mitsubishi_silver_buy": 284.24,
-      "daikichi_sv1000": 279.0,
-      "nanboya_sv1000": 267.0
+      "daikichi_sv1000": 279,
+      "nanboya_sv1000": 267
     },
     "data_quality": {
       "has_rs": true,
@@ -6134,8 +6134,8 @@
       "tanaka_silver_buy": 275.33,
       "nihon_silver_buy": 285.67,
       "mitsubishi_silver_buy": 284.13,
-      "daikichi_sv1000": 286.0,
-      "nanboya_sv1000": 269.0
+      "daikichi_sv1000": 286,
+      "nanboya_sv1000": 269
     },
     "data_quality": {
       "has_rs": true,
@@ -6154,7 +6154,7 @@
     "updated_at_utc": "2026-11-10T10:59:30+00:00",
     "jpmi_ag_jpy_g": 303.14,
     "rs_jpy_g": 285.16,
-    "db_jpy_g": 280.0,
+    "db_jpy_g": 280,
     "mspi_b_jpy_g": 344.25,
     "comex_jpy_g": 265.95,
     "comex_usd_oz": 52.3715,
@@ -6165,8 +6165,8 @@
       "tanaka_silver_buy": 278.52,
       "nihon_silver_buy": 288.75,
       "mitsubishi_silver_buy": 288.2,
-      "daikichi_sv1000": 286.0,
-      "nanboya_sv1000": 274.0
+      "daikichi_sv1000": 286,
+      "nanboya_sv1000": 274
     },
     "data_quality": {
       "has_rs": true,
@@ -6196,8 +6196,8 @@
       "tanaka_silver_buy": 281.49,
       "nihon_silver_buy": 281.82,
       "mitsubishi_silver_buy": 281.16,
-      "daikichi_sv1000": 283.0,
-      "nanboya_sv1000": 266.0
+      "daikichi_sv1000": 283,
+      "nanboya_sv1000": 266
     },
     "data_quality": {
       "has_rs": true,
@@ -6216,8 +6216,8 @@
     "updated_at_utc": "2026-11-13T10:37:07+00:00",
     "jpmi_ag_jpy_g": 287.21,
     "rs_jpy_g": 272.62,
-    "db_jpy_g": 268.0,
-    "mspi_b_jpy_g": 321.0,
+    "db_jpy_g": 268,
+    "mspi_b_jpy_g": 321,
     "comex_jpy_g": 256.52,
     "comex_usd_oz": 49.9594,
     "comex_usd_oz_source": "prices_json",
@@ -6227,8 +6227,8 @@
       "tanaka_silver_buy": 266.53,
       "nihon_silver_buy": 275.99,
       "mitsubishi_silver_buy": 275.33,
-      "daikichi_sv1000": 274.0,
-      "nanboya_sv1000": 262.0
+      "daikichi_sv1000": 274,
+      "nanboya_sv1000": 262
     },
     "data_quality": {
       "has_rs": true,
@@ -6247,7 +6247,7 @@
     "updated_at_utc": "2026-11-19T12:49:09+00:00",
     "jpmi_ag_jpy_g": 275.76,
     "rs_jpy_g": 247.94,
-    "db_jpy_g": 238.0,
+    "db_jpy_g": 238,
     "mspi_b_jpy_g": 341.33,
     "comex_jpy_g": 231.22,
     "comex_usd_oz": 45.1129,
@@ -6258,8 +6258,8 @@
       "tanaka_silver_buy": 249.04,
       "nihon_silver_buy": 247.28,
       "mitsubishi_silver_buy": 247.5,
-      "daikichi_sv1000": 243.0,
-      "nanboya_sv1000": 233.0
+      "daikichi_sv1000": 243,
+      "nanboya_sv1000": 233
     },
     "data_quality": {
       "has_rs": true,
@@ -6279,7 +6279,7 @@
     "jpmi_ag_jpy_g": 272.99,
     "rs_jpy_g": 243.47,
     "db_jpy_g": 230.5,
-    "mspi_b_jpy_g": 345.0,
+    "mspi_b_jpy_g": 345,
     "comex_jpy_g": 218.2,
     "comex_usd_oz": 42.4249,
     "comex_usd_oz_source": "prices_json",
@@ -6289,8 +6289,8 @@
       "tanaka_silver_buy": 249.04,
       "nihon_silver_buy": 233.86,
       "mitsubishi_silver_buy": 247.5,
-      "daikichi_sv1000": 243.0,
-      "nanboya_sv1000": 218.0
+      "daikichi_sv1000": 243,
+      "nanboya_sv1000": 218
     },
     "data_quality": {
       "has_rs": true,
@@ -6320,8 +6320,8 @@
       "tanaka_silver_buy": 249.04,
       "nihon_silver_buy": 233.86,
       "mitsubishi_silver_buy": 247.5,
-      "daikichi_sv1000": 243.0,
-      "nanboya_sv1000": 218.0
+      "daikichi_sv1000": 243,
+      "nanboya_sv1000": 218
     },
     "data_quality": {
       "has_rs": true,
@@ -6340,7 +6340,7 @@
     "updated_at_utc": "2026-11-25T11:12:12+00:00",
     "jpmi_ag_jpy_g": 251.94,
     "rs_jpy_g": 226.31,
-    "db_jpy_g": 212.0,
+    "db_jpy_g": 212,
     "mspi_b_jpy_g": 317.5,
     "comex_jpy_g": 206.05,
     "comex_usd_oz": 40.29,
@@ -6351,8 +6351,8 @@
       "tanaka_silver_buy": 207.57,
       "nihon_silver_buy": 223.85,
       "mitsubishi_silver_buy": 247.5,
-      "daikichi_sv1000": 216.0,
-      "nanboya_sv1000": 208.0
+      "daikichi_sv1000": 216,
+      "nanboya_sv1000": 208
     },
     "data_quality": {
       "has_rs": true,
@@ -6371,7 +6371,7 @@
     "updated_at_utc": "2026-11-26T12:18:20+00:00",
     "jpmi_ag_jpy_g": 245.29,
     "rs_jpy_g": 230.63,
-    "db_jpy_g": 217.0,
+    "db_jpy_g": 217,
     "mspi_b_jpy_g": 288.25,
     "comex_jpy_g": 213.09,
     "comex_usd_oz": 41.601,
@@ -6382,8 +6382,8 @@
       "tanaka_silver_buy": 217.25,
       "nihon_silver_buy": 227.15,
       "mitsubishi_silver_buy": 247.5,
-      "daikichi_sv1000": 223.0,
-      "nanboya_sv1000": 211.0
+      "daikichi_sv1000": 223,
+      "nanboya_sv1000": 211
     },
     "data_quality": {
       "has_rs": true,
@@ -6403,7 +6403,7 @@
     "jpmi_ag_jpy_g": 247.02,
     "rs_jpy_g": 231.55,
     "db_jpy_g": 221.5,
-    "mspi_b_jpy_g": 288.0,
+    "mspi_b_jpy_g": 288,
     "comex_jpy_g": 225.38,
     "comex_usd_oz": 44.0175,
     "comex_usd_oz_source": "prices_json",
@@ -6413,8 +6413,8 @@
       "tanaka_silver_buy": 231.88,
       "nihon_silver_buy": 228.25,
       "mitsubishi_silver_buy": 234.52,
-      "daikichi_sv1000": 231.0,
-      "nanboya_sv1000": 212.0
+      "daikichi_sv1000": 231,
+      "nanboya_sv1000": 212
     },
     "data_quality": {
       "has_rs": true,
@@ -6426,5 +6426,38 @@
       "comex_usd_oz_source": "prices_json",
       "jpmi_component_count": 3
     }
+  },
+  {
+    "date": "2026-11-30",
+    "observation_time_jst": "17:13",
+    "updated_at_utc": "2026-11-30T08:13:56+00:00",
+    "jpmi_ag_jpy_g": 251.84,
+    "rs_jpy_g": 239.84,
+    "db_jpy_g": 232,
+    "mspi_b_jpy_g": 283.67,
+    "comex_jpy_g": 226.7,
+    "comex_usd_oz": 44.1975,
+    "comex_usd_oz_source": "archived_prices_json",
+    "usd_jpy": 159.54,
+    "premium_pct": 11.09,
+    "components": {
+      "tanaka_silver_buy": 232.98,
+      "nihon_silver_buy": 242.55,
+      "mitsubishi_silver_buy": 243.98,
+      "daikichi_sv1000": 237,
+      "nanboya_sv1000": 227
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "b4a436fe71bb6aee5637ef42ef5294b223781776"
   }
 ]
