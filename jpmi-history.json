@@ -6211,6 +6211,39 @@
     }
   },
   {
+    "date": "2026-11-12",
+    "observation_time_jst": "16:06",
+    "updated_at_utc": "2026-11-12T07:06:41+00:00",
+    "jpmi_ag_jpy_g": 305.02,
+    "rs_jpy_g": 285.05,
+    "db_jpy_g": 273.5,
+    "mspi_b_jpy_g": 356.5,
+    "comex_jpy_g": 264.33,
+    "comex_usd_oz": 51.6335,
+    "usd_jpy": 159.23,
+    "premium_pct": 15.39,
+    "components": {
+      "tanaka_silver_buy": 288.53,
+      "nihon_silver_buy": 283.03,
+      "mitsubishi_silver_buy": 283.58,
+      "daikichi_sv1000": 279,
+      "nanboya_sv1000": 268
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": []
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "59e3a89c928d73319578941f5c7b7dfa40c78059"
+  },
+  {
     "date": "2026-11-13",
     "observation_time_jst": "19:00",
     "updated_at_utc": "2026-11-13T10:37:07+00:00",
@@ -6240,6 +6273,105 @@
       "comex_usd_oz_source": "prices_json",
       "jpmi_component_count": 3
     }
+  },
+  {
+    "date": "2026-11-16",
+    "observation_time_jst": "15:23",
+    "updated_at_utc": "2026-11-16T06:23:13+00:00",
+    "jpmi_ag_jpy_g": 289.21,
+    "rs_jpy_g": 266.79,
+    "db_jpy_g": 259.5,
+    "mspi_b_jpy_g": 341.33,
+    "comex_jpy_g": 244.15,
+    "comex_usd_oz": 47.4626,
+    "usd_jpy": 160,
+    "premium_pct": 18.46,
+    "components": {
+      "tanaka_silver_buy": 266.09,
+      "nihon_silver_buy": 267.85,
+      "mitsubishi_silver_buy": 266.42,
+      "daikichi_sv1000": 265,
+      "nanboya_sv1000": 254
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": []
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "385a9e11475e54509506331a8ab19889a11a6a77"
+  },
+  {
+    "date": "2026-11-17",
+    "observation_time_jst": "16:51",
+    "updated_at_utc": "2026-11-17T07:51:46+00:00",
+    "jpmi_ag_jpy_g": 277.51,
+    "rs_jpy_g": 260.52,
+    "db_jpy_g": 251,
+    "mspi_b_jpy_g": 321,
+    "comex_jpy_g": 242.04,
+    "comex_usd_oz": 47.1701,
+    "usd_jpy": 159.6,
+    "premium_pct": 14.65,
+    "components": {
+      "tanaka_silver_buy": 265.21,
+      "nihon_silver_buy": 259.38,
+      "mitsubishi_silver_buy": 256.96,
+      "daikichi_sv1000": 257,
+      "nanboya_sv1000": 245
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": []
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "ee4ffda358c59a9924b747b5031b9dca30125433"
+  },
+  {
+    "date": "2026-11-18",
+    "observation_time_jst": "16:23",
+    "updated_at_utc": "2026-11-18T07:23:55+00:00",
+    "jpmi_ag_jpy_g": 275.14,
+    "rs_jpy_g": 256.92,
+    "db_jpy_g": 247.5,
+    "mspi_b_jpy_g": 321,
+    "comex_jpy_g": 235.18,
+    "comex_usd_oz": 45.9195,
+    "usd_jpy": 159.3,
+    "premium_pct": 16.99,
+    "components": {
+      "tanaka_silver_buy": 253.11,
+      "nihon_silver_buy": 258.39,
+      "mitsubishi_silver_buy": 259.27,
+      "daikichi_sv1000": 252,
+      "nanboya_sv1000": 243
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": []
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "82cd118ae0be78a18b904ed0c89717639722a466"
   },
   {
     "date": "2026-11-19",
@@ -6333,6 +6465,44 @@
       "comex_usd_oz_source": "prices_json",
       "jpmi_component_count": 3
     }
+  },
+  {
+    "date": "2026-11-24",
+    "observation_time_jst": "18:50",
+    "updated_at_utc": "2026-11-24T09:50:46+00:00",
+    "jpmi_ag_jpy_g": 253.82,
+    "rs_jpy_g": 245.45,
+    "db_jpy_g": 234,
+    "mspi_b_jpy_g": 282,
+    "comex_jpy_g": 216.16,
+    "comex_usd_oz": 42.2664,
+    "usd_jpy": 159.07,
+    "premium_pct": 17.42,
+    "components": {
+      "tanaka_silver_buy": 249.04,
+      "nihon_silver_buy": 239.8,
+      "mitsubishi_silver_buy": 247.5,
+      "daikichi_sv1000": 243,
+      "nanboya_sv1000": 225
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": [
+        "tanaka: HTTPError: 503 Server Error: Service Unavailable for url: https://gold.tanaka.co.jp/commodity/souba/english/index.php",
+        "tanaka: kept previous valid value 249.04",
+        "mitsubishi: HTTPError: 503 Server Error: Service Unavailable for url: https://gold.mmc.co.jp/market/silver-price/",
+        "mitsubishi: kept previous valid value 247.5"
+      ]
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "0e144f11859a47b2e7b35623302625b44974cccd"
   },
   {
     "date": "2026-11-25",
