@@ -6629,5 +6629,36 @@
     },
     "source": "reconstructed_from_git_prices_json",
     "git_commit": "b4a436fe71bb6aee5637ef42ef5294b223781776"
+  },
+  {
+    "date": "2026-12-03",
+    "observation_time_jst": "19:00",
+    "updated_at_utc": "2026-12-03T12:36:36+00:00",
+    "jpmi_ag_jpy_g": 270.3,
+    "rs_jpy_g": 245.41,
+    "db_jpy_g": 236.5,
+    "mspi_b_jpy_g": 329.0,
+    "comex_jpy_g": 235.31,
+    "comex_usd_oz": 45.3578,
+    "comex_usd_oz_source": "prices_json",
+    "usd_jpy": 161.36,
+    "premium_pct": 14.87,
+    "components": {
+      "tanaka_silver_buy": 244.53,
+      "nihon_silver_buy": 244.97,
+      "mitsubishi_silver_buy": 246.73,
+      "daikichi_sv1000": 245.0,
+      "nanboya_sv1000": 228.0
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "comex_usd_oz_source": "prices_json",
+      "jpmi_component_count": 3
+    }
   }
 ]
