@@ -6631,6 +6631,78 @@
     "git_commit": "b4a436fe71bb6aee5637ef42ef5294b223781776"
   },
   {
+    "date": "2026-12-01",
+    "observation_time_jst": "18:59",
+    "updated_at_utc": "2026-12-01T09:59:15+00:00",
+    "jpmi_ag_jpy_g": 261.55,
+    "rs_jpy_g": 239.84,
+    "db_jpy_g": 232,
+    "mspi_b_jpy_g": 312.8,
+    "comex_jpy_g": 225.95,
+    "comex_usd_oz": 44.0221,
+    "comex_usd_oz_source": "archived_prices_json",
+    "usd_jpy": 159.64,
+    "premium_pct": 15.76,
+    "components": {
+      "tanaka_silver_buy": 232.98,
+      "nihon_silver_buy": 242.55,
+      "mitsubishi_silver_buy": 243.98,
+      "daikichi_sv1000": 237,
+      "nanboya_sv1000": 227
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": [
+        "Retail and dealer inputs were carried in the archived feed from the 08:24 JST refresh. COMEX was refreshed at 18:59 JST."
+      ]
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "aa3719c7baccec3cd4f4f69eb26955aef535c7d2"
+  },
+  {
+    "date": "2026-12-02",
+    "observation_time_jst": "16:58",
+    "updated_at_utc": "2026-12-02T07:58:45+00:00",
+    "jpmi_ag_jpy_g": 252.87,
+    "rs_jpy_g": 239.62,
+    "db_jpy_g": 230,
+    "mspi_b_jpy_g": 289,
+    "comex_jpy_g": 223.6,
+    "comex_usd_oz": 43.5022,
+    "comex_usd_oz_source": "archived_prices_json",
+    "usd_jpy": 159.87,
+    "premium_pct": 13.09,
+    "components": {
+      "tanaka_silver_buy": 242.11,
+      "nihon_silver_buy": 238.04,
+      "mitsubishi_silver_buy": 238.7,
+      "daikichi_sv1000": 235,
+      "nanboya_sv1000": 225
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": [
+        "Latest same-day retail and dealer refresh available before 19:00 JST. The next price refresh was at 06:30 JST on December 3."
+      ]
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "efa2cfeb6d23104d119aec4af2a39ee18337823f"
+  },
+  {
     "date": "2026-12-03",
     "observation_time_jst": "19:00",
     "updated_at_utc": "2026-12-03T12:36:36+00:00",
