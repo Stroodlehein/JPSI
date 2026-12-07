@@ -4,9 +4,9 @@
     "tanaka_silver_buy": 244.75,
     "mitsubishi_silver_buy": 262.35,
     "daikichi_sv1000": 258.0,
-    "comex_silver_usd_oz": 46.0884,
-    "usd_jpy": 161.05,
-    "comex_silver_jpy_g": 238.64,
+    "comex_silver_usd_oz": 45.5739,
+    "usd_jpy": 160.43,
+    "comex_silver_jpy_g": 235.07,
     "nihon_silver_buy": 254.32,
     "nanboya_sv1000": 247.0,
     "mercari_mspi_b": 344.5,
@@ -21,7 +21,7 @@
     "daikichi": "https://www.kaitori-daikichi.jp/list/gold/silver/souba/",
     "nanboya": "https://nanboya.com/ajax/todays-prices.json"
   },
-  "comex_updated_at_utc": "2026-12-07T09:42:23+00:00",
+  "comex_updated_at_utc": "2026-12-07T23:22:23+00:00",
   "mercari_listings": [
     {
       "coin": "American Silver Eagle",
