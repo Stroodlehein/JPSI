@@ -110,8 +110,10 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
 .bc-index-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:4px;}
 .bc-index-name{font-family:'DM Mono',monospace;font-size:0.9rem;letter-spacing:0.16em;color:var(--ink3);white-space:nowrap;}
 .bc-main{margin-bottom:6px;}
-.bc-main-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;}
-.bc-oz-line{font-size:clamp(2.5rem, 8vw, 4.5rem);color:var(--ink);font-weight:500;line-height:1;white-space:nowrap;letter-spacing:-0.02em;}
+.bc-main-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;}
+.bc-usd-price{display:inline-flex;align-items:baseline;gap:8px;}
+.bc-jpy-price{font-size:clamp(1rem, 4vw, 1.5rem);font-weight:700;color:var(--ink);white-space:nowrap;}
+.bc-oz-line{font-size:clamp(2.15rem, 7vw, 3.75rem);color:var(--ink);font-weight:500;line-height:1;white-space:nowrap;letter-spacing:-0.02em;}
 .bc-oz-unit{font-size:1.25rem;color:var(--ink2);white-space:nowrap;}
 .bc-price-meta{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:10px;font-size:1.15rem;color:var(--ink3);}
 .bc-price-meta > span{white-space:nowrap;}
@@ -256,12 +258,14 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
   </div>
   <div class="bc-main">
     <div class="bc-main-price">
-      <span class="bc-oz-line" id="jpsi-usd-oz">$—</span>
-      <span class="bc-oz-unit">/ oz</span>
+      <span class="bc-usd-price">
+        <span class="bc-oz-line" id="jpsi-usd-oz">$—</span>
+        <span class="bc-oz-unit">/ oz</span>
+      </span>
+      <span class="bc-jpy-price"><span id="jpsi-display">—</span> / g</span>
     </div>
     <div class="bc-price-meta">
       <span id="jpsi-usd-g">$— / g</span>
-      <span><span id="jpsi-display">—</span> / g</span>
     </div>
   </div>
   <div class="bc-subtitle" data-en="Japan Physical Silver Index · Weighted composite of refinery, dealer, and street prices" data-ja="日本現物銀指数 · 精錬所・業者・フリマの加重複合指数">Japan Physical Silver Index · Weighted composite of refinery, dealer, and street prices</div>
