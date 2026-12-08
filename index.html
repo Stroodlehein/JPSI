@@ -173,6 +173,7 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
 .price-card.db-card .pc-source{color:#2a3a6c;}
 .sr-table-card{border:1px solid #dfc8a8;background:#fdf6ee;border-left:2px solid #c8843a;overflow:hidden;}
 .sr-table-card.loaded{border-color:#d4b07a;background:#fdf3e6;}
+.sr-table-card .pc-source{color:#75491e;margin:0;padding:16px var(--sr-cell-padding, 18px) 10px;}
 .weights-section{background:var(--paper);border:1px solid var(--border);margin-bottom:28px;}
 .ws-header{padding:14px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;background:rgba(23,20,15,0.018);}
 .ws-header h2{font-size:0.98rem;font-weight:500;color:var(--ink);}
@@ -357,6 +358,7 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
     <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink4);" id="sr-last-updated"></span>
   </h2>
   <div id="sr-table-container" class="price-card sr-table-card loaded" style="padding:0;">
+    <div class="pc-source">Mercari <strong lang="ja">メルカリ</strong></div>
     <table style="width:100%;border-collapse:collapse;">
       <thead>
         <tr style="background:rgba(23,20,15,0.025);border-bottom:1px solid var(--border);">
