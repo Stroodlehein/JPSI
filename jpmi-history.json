@@ -6763,5 +6763,42 @@
       "comex_usd_oz_source": "prices_json",
       "jpmi_component_count": 3
     }
+  },
+  {
+    "date": "2026-12-07",
+    "observation_time_jst": "18:42",
+    "updated_at_utc": "2026-12-07T09:42:23+00:00",
+    "jpmi_ag_jpy_g": 285.12,
+    "rs_jpy_g": 258.35,
+    "db_jpy_g": 252.5,
+    "mspi_b_jpy_g": 344.5,
+    "comex_jpy_g": 238.64,
+    "comex_usd_oz": 46.0884,
+    "comex_usd_oz_source": "archived_prices_json",
+    "usd_jpy": 161.05,
+    "premium_pct": 19.48,
+    "components": {
+      "tanaka_silver_buy": 258.39,
+      "nihon_silver_buy": 254.32,
+      "mitsubishi_silver_buy": 262.35,
+      "daikichi_sv1000": 258,
+      "nanboya_sv1000": 247
+    },
+    "data_quality": {
+      "has_rs": true,
+      "has_db": true,
+      "has_mspi_b": true,
+      "has_comex": true,
+      "has_comex_usd_oz": true,
+      "has_usd_jpy": true,
+      "comex_usd_oz_source": "archived_prices_json",
+      "jpmi_component_count": 3,
+      "reconstructed": true,
+      "source_errors": [
+        "Latest same-day archived feed at 18:42 JST. Refinery and dealer inputs were carried from the 17:01 JST refresh."
+      ]
+    },
+    "source": "reconstructed_from_git_prices_json",
+    "git_commit": "831fd141814f2d5a42ed7222d588d45aabbe6099"
   }
 ]
