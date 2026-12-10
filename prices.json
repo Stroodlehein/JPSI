@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-10T00:53:55+00:00",
+  "updated_at_utc": "2026-12-10T14:25:05+00:00",
   "prices_jpy_per_g": {
-    "tanaka_silver_buy": 260.92,
-    "mitsubishi_silver_buy": 251.35,
+    "tanaka_silver_buy": 241.67,
+    "mitsubishi_silver_buy": 261.47,
     "daikichi_sv1000": 250.0,
     "comex_silver_usd_oz": 45.236,
     "usd_jpy": 161.19,
     "comex_silver_jpy_g": 234.43,
-    "nihon_silver_buy": 258.61,
-    "nanboya_sv1000": 235.0,
+    "nihon_silver_buy": 253.55,
+    "nanboya_sv1000": 243.0,
     "mercari_mspi_b": 341.67,
     "mercari_mspi_b_listings": 3,
     "mercari_mspi_b_avg_jpy": 10633
