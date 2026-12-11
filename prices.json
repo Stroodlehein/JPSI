@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-11T03:26:25+00:00",
+  "updated_at_utc": "2026-12-11T14:59:33+00:00",
   "prices_jpy_per_g": {
-    "tanaka_silver_buy": 239.91,
+    "tanaka_silver_buy": 236.06,
     "mitsubishi_silver_buy": 240.46,
-    "daikichi_sv1000": 250.0,
+    "daikichi_sv1000": 232.0,
     "comex_silver_usd_oz": 42.8392,
     "usd_jpy": 161.2,
     "comex_silver_jpy_g": 222.02,
@@ -13,10 +13,7 @@
     "mercari_mspi_b_listings": 3,
     "mercari_mspi_b_avg_jpy": 9600
   },
-  "errors": [
-    "daikichi: HTTPError: 403 Client Error: Forbidden for url: https://www.kaitori-daikichi.jp/list/gold/silver/souba/",
-    "daikichi: kept previous valid value 250.0"
-  ],
+  "errors": [],
   "sources": {
     "tanaka": "https://gold.tanaka.co.jp/commodity/souba/english/index.php",
     "nihon": "https://material.co.jp/market.php",
