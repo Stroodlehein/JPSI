@@ -273,12 +273,12 @@ def latest_history_value_before(history, date_jst, key):
     return safe_float(prior_rows[-1].get(key))
 
 
-def append_daily_jpmi_history_if_ready(out):
-    utc_now = datetime.now(timezone.utc)
+def append_daily_jpmi_history_if_ready(out, *, archived_observation=None):
+    utc_now = archived_observation[0] if archived_observation else datetime.now(timezone.utc)
     jst_now = utc_now + timedelta(hours=9)
     date_jst = jst_now.date().isoformat()
 
-    if jst_now.hour < JPMI_DAILY_OBSERVATION_HOUR_JST:
+    if archived_observation is None and jst_now.hour < JPMI_DAILY_OBSERVATION_HOUR_JST:
         print(
             f"JPMI history skipped: official daily observation is "
             f"{JPMI_DAILY_OBSERVATION_HOUR_JST}:00 JST or later. "
@@ -380,6 +380,26 @@ def append_daily_jpmi_history_if_ready(out):
         (i for i, existing_row in enumerate(history) if existing_row.get("date") == date_jst),
         None
     )
+
+    if archived_observation:
+        if existing_index is not None:
+            return
+        quality = row["data_quality"]
+        if not all(quality[key] for key in (
+            "has_rs", "has_db", "has_mspi_b", "has_comex", "has_comex_usd_oz", "has_usd_jpy",
+        )) or comex_usd_source == "carried_forward_from_previous_history_row":
+            raise ValueError(f"Incomplete archived JPMI inputs for {date_jst}")
+        row.update(
+            observation_time_jst=jst_now.strftime("%H:%M"),
+            source="reconstructed_from_git_prices_json",
+            git_commit=archived_observation[1],
+        )
+        quality["reconstructed"] = True
+        if out.get("errors"):
+            quality["source_errors"] = out["errors"]
+        if comex_usd_source == "prices_json":
+            row["comex_usd_oz_source"] = "archived_prices_json"
+            quality["comex_usd_oz_source"] = "archived_prices_json"
 
     if existing_index is None:
         history.append(row)
