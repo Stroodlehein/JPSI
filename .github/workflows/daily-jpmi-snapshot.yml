@@ -17,7 +17,7 @@ on:
 
 permissions:
   actions: write
-  contents: read
+  contents: write
 
 concurrency:
   group: daily-jpmi-snapshot-safety-net
@@ -36,6 +36,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
 
       - name: Check whether tonight's snapshot is needed
         id: snapshot-check
@@ -80,17 +81,79 @@ jobs:
           echo "The Update JPSI price feeds workflow was dispatched."
           echo "Its existing duplicate protection will create one row for today's JST date."
 
-      - name: Audit recent historical gaps
-        if: always()
+      - name: Find missing weekday observations
+        id: gaps
         run: |
           python - <<'PY'
           import json
+          import os
           from datetime import datetime, timedelta, timezone
           today = datetime.now(timezone(timedelta(hours=9))).date()
           with open('jpmi-history.json') as f:
-              dates = {r['date'] for r in json.load(f)}
-          missing = [(today-timedelta(days=i)).isoformat() for i in range(1,8) if (today-timedelta(days=i)).weekday()<5 and (today-timedelta(days=i)).isoformat() not in dates]
-          if missing:
-              print('::error::Missing JPMI weekday observations (verify holidays): ' + ', '.join(missing))
-              raise SystemExit(1)
+              dates = {row['date'] for row in json.load(f)}
+          recent = [today - timedelta(days=i) for i in range(7, 0, -1)]
+          missing = [day.isoformat() for day in recent if day.weekday() < 5 and day.isoformat() not in dates]
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print('dates=' + ' '.join(missing), file=output)
           PY
+
+      - name: Recover missing observations from same-day archives
+        if: steps.gaps.outputs.dates != ''
+        env:
+          MISSING_DATES: ${{ steps.gaps.outputs.dates }}
+        run: |
+          python -m venv "$RUNNER_TEMP/jpmi-recovery"
+          "$RUNNER_TEMP/jpmi-recovery/bin/pip" install requests beautifulsoup4
+          "$RUNNER_TEMP/jpmi-recovery/bin/python" - <<'PY'
+          import json
+          import os
+          import subprocess
+          from datetime import datetime, time, timedelta, timezone
+          from scripts.fetch_prices import append_daily_jpmi_history_if_ready
+
+          jst = timezone(timedelta(hours=9))
+          unresolved = []
+          for date in os.environ['MISSING_DATES'].split():
+              start = datetime.combine(datetime.fromisoformat(date).date(), time.min, jst)
+              end = start + timedelta(days=1)
+              commits = subprocess.check_output([
+                  'git', 'log', '--format=%H', f'--since-as-filter={start.isoformat()}',
+                  f'--until={(end - timedelta(seconds=1)).isoformat()}', '--', 'prices.json',
+              ], text=True).splitlines()
+              for commit in commits:
+                  feed = json.loads(subprocess.check_output(
+                      ['git', 'show', f'{commit}:prices.json'], text=True,
+                  ))
+                  if feed.get('mspi_updated_date') != date:
+                      continue
+                  try:
+                      observed = max(datetime.fromisoformat(feed[key]) for key in (
+                          'updated_at_utc', 'comex_updated_at_utc', 'mspi_updated_at_utc',
+                      ))
+                      if not start <= observed < end:
+                          continue
+                      append_daily_jpmi_history_if_ready(feed, archived_observation=(observed, commit))
+                  except (KeyError, TypeError, ValueError) as error:
+                      print(f'Skipping {commit} for {date}: {error}')
+                      continue
+                  break
+              else:
+                  unresolved.append(date)
+
+          if unresolved:
+              with open(os.path.join(os.environ['RUNNER_TEMP'], 'jpmi-unresolved'), 'w') as output:
+                  output.write(', '.join(unresolved))
+          PY
+
+          if ! git diff --quiet -- jpmi-history.json; then
+            git config user.name "JPMI Bot"
+            git config user.email "bot@japanphysicalmetals.jp"
+            git add jpmi-history.json
+            git commit -m "Recover missing JPMI snapshots from archived prices"
+            git push origin HEAD:main
+          fi
+
+          if [ -f "$RUNNER_TEMP/jpmi-unresolved" ]; then
+            echo "::error::Missing JPMI observations with no complete same-day archive: $(cat "$RUNNER_TEMP/jpmi-unresolved")"
+            exit 1
+          fi
