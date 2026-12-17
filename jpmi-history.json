@@ -7027,6 +7027,10 @@
   },
   {
     "date": "2026-12-17",
+    "mspi_carried_forward": true,
+    "mspi_observed_date": "2026-12-16",
+    "mspi_observation_status": "no_sales",
+    "mspi_qualifying_sales": 0,
     "observation_time_jst": "19:00",
     "updated_at_utc": "2026-12-17T12:57:53+00:00",
     "jpmi_ag_jpy_g": 255.23,
