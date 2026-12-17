@@ -254,9 +254,7 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
       </div>
     </div>
 
-    <div style="margin-top:8px;font-size:0.65rem;color:var(--ink4);line-height:1.6;">
-      MSPI-B updated Mon–Fri on trading days. No update = no Mercari sales or market closed.
-    </div>
+    <div style="margin-top:8px;font-size:0.65rem;color:var(--ink4);line-height:1.6;" data-en="MSPI-B updated Mon–Fri. If no fresh observation is available, the last observed JPY price is carried forward using daily archived COMEX and FX. Confirmed zero-sale days are marked in the tooltip." data-ja="MSPI-Bは月〜金に更新。新規観測がない場合は前回の円建て価格を繰り越し、当日のCOMEXと為替で換算します。成約0件と確認された日はツールチップに表示します。">MSPI-B updated Mon–Fri. If no fresh observation is available, the last observed JPY price is carried forward using daily archived COMEX and FX. Confirmed zero-sale days are marked in the tooltip.</div>
 
     <div class="history-access">
       <div>
@@ -333,7 +331,14 @@ async function loadPrices() {
     }
 
     render(comexUsd, usdJpy, mspiJpyG);
-    drawCharts(history);
+    let dailyArchive = [];
+    try {
+      const archiveRes = await fetch('./jpmi-history.json?t=' + Date.now(), { signal: AbortSignal.timeout(10000) });
+      if (archiveRes.ok) dailyArchive = await archiveRes.json();
+    } catch (err) {
+      console.warn('Daily archive unavailable; using recorded chart observations.', err);
+    }
+    drawCharts(withCarriedForwardDays(history, dailyArchive));
 
   } catch (e) {
     document.getElementById('ts-text').textContent = 'Could not load prices';
@@ -365,6 +370,34 @@ function render(comexUsd, usdJpy, mspiJpyG) {
     document.getElementById('comex-jpy').textContent = 'Unavailable';
     document.getElementById('premium-pct').textContent = '—';
   }
+}
+
+function withCarriedForwardDays(history, archive) {
+  const completeDays = new Set(history.filter(d =>
+    Number.isFinite(d.mspi_b_jpy_g) && Number.isFinite(d.comex_usd) &&
+    Number.isFinite(d.usd_jpy) && d.comex_usd > 0 && d.usd_jpy > 0
+  ).map(d => d.t.slice(0, 10)));
+  const extra = [];
+  for (const d of Array.isArray(archive) ? archive : []) {
+    if (!d.mspi_carried_forward || completeDays.has(d.date) ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(d.date) ||
+        !Number.isFinite(d.mspi_b_jpy_g) || d.mspi_b_jpy_g <= 0 ||
+        !Number.isFinite(d.comex_usd_oz) || d.comex_usd_oz <= 0 ||
+        !Number.isFinite(d.usd_jpy) || d.usd_jpy <= 0) continue;
+    // The archive's nominal observation time is 19:00 JST, not a sale timestamp.
+    extra.push({
+      t: d.date + 'T10:00+00:00',
+      mspi_b_jpy_g: d.mspi_b_jpy_g,
+      comex_usd: d.comex_usd_oz,
+      usd_jpy: d.usd_jpy,
+      listings: d.mspi_observation_status === 'no_sales' ? 0 : null,
+      mspi_carried_forward: true,
+      mspi_observed_date: d.mspi_observed_date,
+      mspi_observation_status: d.mspi_observation_status
+    });
+    completeDays.add(d.date);
+  }
+  return [...history, ...extra];
 }
 
 function drawCharts(history) {
@@ -447,6 +480,16 @@ function drawCharts(history) {
     return parseFloat((((phys - d.comex_usd) / d.comex_usd) * 100).toFixed(1));
   });
 
+  const carriedForwardNote = items => {
+    const d = daily[items[0]?.dataIndex];
+    if (!d?.mspi_carried_forward) return '';
+    const ja = document.querySelector('.lang-btn.active')?.textContent.trim() === 'JP';
+    const status = d.mspi_observation_status === 'no_sales'
+      ? (ja ? '対象成約0件・前回価格を繰越' : '0 qualifying sales · price carried forward')
+      : (ja ? '新規データ未確認・前回価格を繰越' : 'No new confirmed observation · price carried forward');
+    return [status, ...(d.mspi_observed_date ? [(ja ? '元の観測日: ' : 'Source observation: ') + d.mspi_observed_date] : [])];
+  };
+
   const gc = 'rgba(0,0,0,0.06)';
   const tc = '#999';
 
@@ -501,7 +544,8 @@ function drawCharts(history) {
           titleColor: '#999',
           bodyColor: '#333',
           callbacks: {
-            label: ctx => ' ' + ctx.dataset.label + ': $' + ctx.parsed.y.toFixed(2) + '/oz'
+            label: ctx => ' ' + ctx.dataset.label + ': $' + ctx.parsed.y.toFixed(2) + '/oz',
+            afterBody: carriedForwardNote
           }
         }
       },
@@ -556,7 +600,8 @@ function drawCharts(history) {
           titleColor: '#999',
           bodyColor: '#333',
           callbacks: {
-            label: ctx => ' Premium: +' + ctx.parsed.y.toFixed(1) + '%'
+            label: ctx => ' Premium: ' + (ctx.parsed.y >= 0 ? '+' : '') + ctx.parsed.y.toFixed(1) + '%',
+            afterBody: carriedForwardNote
           }
         }
       },
