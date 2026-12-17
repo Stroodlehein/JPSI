@@ -376,6 +376,14 @@ def append_daily_jpmi_history_if_ready(out, *, archived_observation=None):
         },
     }
 
+    # A stale manual observation is not a new sale. Missing input is not proof of zero sales.
+    mspi_date = out.get("mspi_updated_date")
+    row["mspi_observed_date"] = mspi_date
+    row["mspi_carried_forward"] = bool(mspi_date and mspi_date < date_jst)
+    row["mspi_qualifying_sales"] = (prices.get("mercari_mspi_b_listings")
+                                    if mspi_date == date_jst else None)
+    row["mspi_observation_status"] = ("observed" if mspi_date == date_jst else "carried_forward_unconfirmed")
+
     existing_index = next(
         (i for i, existing_row in enumerate(history) if existing_row.get("date") == date_jst),
         None
