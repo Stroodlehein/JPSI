@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18T05:16:37+00:00",
+  "updated_at_utc": "2026-12-18T11:23:17+00:00",
   "prices_jpy_per_g": {
-    "tanaka_silver_buy": 244.09,
+    "tanaka_silver_buy": 227.15,
     "mitsubishi_silver_buy": 236.5,
     "daikichi_sv1000": 234.0,
     "comex_silver_usd_oz": 42.7122,
@@ -14,8 +14,8 @@
     "mercari_mspi_b_avg_jpy": 9300
   },
   "errors": [
-    "tanaka: HTTPError: 503 Server Error: Service Unavailable for url: https://gold.tanaka.co.jp/commodity/souba/english/index.php",
-    "tanaka: kept previous valid value 244.09",
+    "nihon: ConnectTimeout: HTTPSConnectionPool(host='material.co.jp', port=443): Max retries exceeded with url: /market.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='material.co.jp', port=443) at 0x7f5d1af73dd0>, 'Connection to material.co.jp timed out. (connect timeout=30)'))",
+    "nihon: kept previous valid value 235.51",
     "mitsubishi: HTTPError: 503 Server Error: Service Unavailable for url: https://gold.mmc.co.jp/market/silver-price/",
     "mitsubishi: kept previous valid value 236.5"
   ],
