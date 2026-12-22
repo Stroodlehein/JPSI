@@ -9,9 +9,9 @@
     "comex_silver_jpy_g": 219.25,
     "nihon_silver_buy": 238.7,
     "nanboya_sv1000": 228.0,
-    "mercari_mspi_b": 282.5,
+    "mercari_mspi_b": 287.5,
     "mercari_mspi_b_listings": 2,
-    "mercari_mspi_b_avg_jpy": 8800
+    "mercari_mspi_b_avg_jpy": 8950
   },
   "errors": [
     "mitsubishi: HTTPError: 503 Server Error: Service Unavailable for url: https://gold.mmc.co.jp/market/silver-price/",
@@ -32,11 +32,11 @@
       "jpy_g": 257.0
     },
     {
-      "coin": "Austrian Philharmonic",
-      "jpy": 9600,
-      "jpy_g": 308.0
+      "coin": "Canadian Maple Leaf",
+      "jpy": 9900,
+      "jpy_g": 318.0
     }
   ],
-  "mspi_updated_at_utc": "2026-12-21T00:11:59+00:00",
-  "mspi_updated_date": "2026-12-21"
+  "mspi_updated_at_utc": "2026-12-22T00:03:17+00:00",
+  "mspi_updated_date": "2026-12-22"
 }
