@@ -209,6 +209,16 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
   .footer-right{text-align:left;}
   .masthead-right{align-items:flex-start;}
 }
+
+/* Market intelligence conversion link; independent of index data rendering. */
+.intel-invitation{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff8ee;border:1px solid #e5d7bf;border-left:3px solid var(--red);padding:16px 18px;margin:0 0 28px;}
+.intel-invitation-copy{flex:1 1 300px;min-width:0;}
+.intel-invitation h2{font-family:'Playfair Display',Georgia,serif;font-size:1.1rem;line-height:1.4;color:var(--ink);margin-bottom:5px;}
+.intel-invitation p{font-size:.78rem;line-height:1.65;color:var(--ink2);}
+.intel-invitation a{display:inline-block;background:var(--red);color:white;text-decoration:none;font-size:.75rem;line-height:1.5;font-weight:500;padding:10px 14px;border-radius:2px;}
+.intel-invitation a:hover{background:#632018;}
+.intel-invitation a:focus-visible{outline:2px solid var(--red);outline-offset:3px;}
+@media(max-width:520px){.intel-invitation{padding:14px;gap:12px;}.intel-invitation a{width:100%;text-align:center;}}
 </style>
 </head>
 <body>
@@ -294,6 +304,15 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Mono',monospace;font-
     <div class="bc-methodology-note" data-en="Tanaka · Nihon Material · Nanboya · Daikichi · Mercari MSPI-B" data-ja="田中 · 日本マテリアル · なんぼや · 大吉 · メルカリ MSPI-B">Tanaka · Nihon Material · Nanboya · Daikichi · Mercari MSPI-B</div>
   </div>
 </div>
+
+
+<section class="intel-invitation" aria-labelledby="intel-invitation-title">
+  <div class="intel-invitation-copy">
+    <h2 id="intel-invitation-title" data-en="One price is a snapshot. The trend tells you more." data-ja="日々の価格だけでなく、その推移を把握する。">One price is a snapshot. The trend tells you more.</h2>
+    <p data-en="Compare Japan’s physical silver premiums over time, explore historical COMEX and Mercari data, and read independent monthly analysis." data-ja="日本の現物銀プレミアムの推移、COMEX・メルカリの過去データ、独立した月次分析をご覧いただけます。">Compare Japan’s physical silver premiums over time, explore historical COMEX and Mercari data, and read independent monthly analysis.</p>
+  </div>
+  <a href="market-intelligence-preview.html" data-en="Explore Market Intelligence →" data-ja="マーケット情報を見る →" onclick="if(typeof gtag==='function')gtag('event','market_intelligence_click',{placement:'index'})">Explore Market Intelligence →</a>
+</section>
 
 <!-- RS -->
 <div class="section-group">
