@@ -4,9 +4,9 @@
     "tanaka_silver_buy": 228.91,
     "mitsubishi_silver_buy": 237.6,
     "daikichi_sv1000": 235.0,
-    "comex_silver_usd_oz": 41.172,
+    "comex_silver_usd_oz": 41.0658,
     "usd_jpy": 162.79,
-    "comex_silver_jpy_g": 215.49,
+    "comex_silver_jpy_g": 214.93,
     "nihon_silver_buy": 235.4,
     "nanboya_sv1000": 226.0,
     "mercari_mspi_b": 305.5,
@@ -24,7 +24,7 @@
     "daikichi": "https://www.kaitori-daikichi.jp/list/gold/silver/souba/",
     "nanboya": "https://nanboya.com/ajax/todays-prices.json"
   },
-  "comex_updated_at_utc": "2026-12-29T20:29:58+00:00",
+  "comex_updated_at_utc": "2026-12-30T01:30:43+00:00",
   "mercari_listings": [
     {
       "coin": "Austrian Philharmonic",
